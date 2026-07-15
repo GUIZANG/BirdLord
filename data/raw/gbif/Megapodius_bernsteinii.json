@@ -1,0 +1,12 @@
+{
+  "scientificName": "Megapodius bernsteinii Schlegel, 1866",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Megapodiidae",
+  "genus": "Megapodius",
+  "species": "Megapodius bernsteinii",
+  "matchType": "EXACT",
+  "confidence": 99
+}

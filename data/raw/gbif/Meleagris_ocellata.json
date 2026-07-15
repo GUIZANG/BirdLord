@@ -1,0 +1,12 @@
+{
+  "scientificName": "Meleagris ocellata Cuvier, 1820",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Meleagris",
+  "species": "Meleagris ocellata",
+  "matchType": "EXACT",
+  "confidence": 99
+}

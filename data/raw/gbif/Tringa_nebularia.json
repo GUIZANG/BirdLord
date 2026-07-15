@@ -1,0 +1,12 @@
+{
+  "scientificName": "Tringa nebularia (Gunnerus, 1767)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "genus": "Tringa",
+  "species": "Tringa nebularia",
+  "matchType": "EXACT",
+  "confidence": 99
+}

@@ -1,0 +1,12 @@
+{
+  "scientificName": "Patagona gigas (Vieillot, 1824)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Patagona",
+  "species": "Patagona gigas",
+  "matchType": "EXACT",
+  "confidence": 99
+}

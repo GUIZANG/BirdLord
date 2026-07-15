@@ -1,0 +1,12 @@
+{
+  "scientificName": "Francolinus francolinus (Linnaeus, 1766)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Francolinus",
+  "species": "Francolinus francolinus",
+  "matchType": "EXACT",
+  "confidence": 99
+}

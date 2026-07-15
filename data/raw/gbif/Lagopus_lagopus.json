@@ -1,0 +1,12 @@
+{
+  "scientificName": "Lagopus lagopus (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Lagopus",
+  "species": "Lagopus lagopus",
+  "matchType": "EXACT",
+  "confidence": 99
+}

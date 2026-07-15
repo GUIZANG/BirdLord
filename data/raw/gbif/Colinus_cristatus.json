@@ -1,0 +1,12 @@
+{
+  "scientificName": "Colinus cristatus (Linnaeus, 1766)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Odontophoridae",
+  "genus": "Colinus",
+  "species": "Colinus cristatus",
+  "matchType": "EXACT",
+  "confidence": 99
+}

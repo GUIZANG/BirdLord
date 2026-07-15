@@ -1,0 +1,12 @@
+{
+  "scientificName": "Colinus virginianus (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Odontophoridae",
+  "genus": "Colinus",
+  "species": "Colinus virginianus",
+  "matchType": "EXACT",
+  "confidence": 99
+}

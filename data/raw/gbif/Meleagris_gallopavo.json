@@ -1,0 +1,12 @@
+{
+  "scientificName": "Meleagris gallopavo Linnaeus, 1758",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Meleagris",
+  "species": "Meleagris gallopavo",
+  "matchType": "EXACT",
+  "confidence": 99
+}
