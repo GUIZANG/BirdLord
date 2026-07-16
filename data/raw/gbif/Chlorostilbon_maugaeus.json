@@ -1,0 +1,16 @@
+{
+  "scientificName": "Chlorostilbon maugaeus (Audebert & Vieillot, 1801)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Riccordia",
+  "species": "Riccordia maugaeus",
+  "usageKey": 2476073,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "Puerto Rico (primarily in montane forests)"
+  }
+}

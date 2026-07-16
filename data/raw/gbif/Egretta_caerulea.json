@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta caerulea (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta caerulea",
+  "usageKey": 2480894,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "US to s Brazil, Uruguay and West Indies FLO; PIC; GRA*; SJG; SMG* Breeding regions are NA, MA, SA. Breeding subregions are se USA to s Brazil."
+  }
+}

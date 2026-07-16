@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis kinabaluensis W.L.Sclater, 1919",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis kinabaluensis",
+  "usageKey": 2480430,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mountains of n Borneo Breeding regions are OR. Breeding subregions are montane Borneo."
+  }
+}

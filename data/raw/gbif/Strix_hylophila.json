@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix hylophila Temminck, 1825",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix hylophila",
+  "usageKey": 2497529,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Paraguay to se Brazil (Minas Gerais) and extreme ne Argentina Breeding regions are SA. Breeding subregions are se Brazil, e Paraguay and ne Argentina."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Charadrius leschenaultii R.Lesson, 1826",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Charadriiformes",
+  "family": "Charadriidae",
+  "genus": "Charadrius",
+  "species": "Charadrius leschenaultii",
+  "usageKey": 2480297,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are inland w to ec Asia: Turkey to e Mongolia. Non breeding regions are coastal e, s Africa to s Ryukyu Is. (=Nansei Shoto; s Japan), Australia, Melanesia and w Micronesia."
+  }
+}

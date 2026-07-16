@@ -1,0 +1,16 @@
+{
+  "scientificName": "Cuculus solitarius Stephens, 1815",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "genus": "Cuculus",
+  "species": "Cuculus solitarius",
+  "usageKey": 5231903,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Intra-African migrant south of the Sahara Breeding regions are AF. Breeding subregions are widespread."
+  }
+}

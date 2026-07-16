@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chlorostilbon",
   "species": "Chlorostilbon mellisugus",
+  "usageKey": 2476077,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are n, ne."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope purpurascens",
+  "usageKey": 2482225,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Mexico to nw SA."
+  }
 }

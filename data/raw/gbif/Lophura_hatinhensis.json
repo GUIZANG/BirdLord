@@ -7,6 +7,8 @@
   "family": "Phasianidae",
   "genus": "Lophura",
   "species": "Lophura edwardsi",
+  "usageKey": 5227992,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {}
 }

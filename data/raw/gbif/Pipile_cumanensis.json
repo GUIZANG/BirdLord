@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pipile",
   "species": "Pipile cumanensis",
+  "usageKey": 2482310,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Colombia to the Guianas, w Brazil and Peru."
+  }
 }

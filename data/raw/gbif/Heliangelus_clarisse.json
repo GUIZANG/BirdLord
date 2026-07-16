@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus clarisse (Longuemare, 1841)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus clarisse",
+  "usageKey": 9376700,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Colombia and w Venezuela."
+  }
+}

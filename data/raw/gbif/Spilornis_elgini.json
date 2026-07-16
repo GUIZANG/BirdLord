@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis elgini (Blyth, 1863)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis elgini",
+  "usageKey": 2480432,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of Andaman Islands Breeding regions are OR. Breeding subregions are Andaman Is.."
+  }
+}

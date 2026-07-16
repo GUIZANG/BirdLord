@@ -7,6 +7,10 @@
   "family": "Apterygidae",
   "genus": "Apteryx",
   "species": "Apteryx australis",
+  "usageKey": 2495145,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are sw South and Stewart Is. (New Zealand)."
+  }
 }

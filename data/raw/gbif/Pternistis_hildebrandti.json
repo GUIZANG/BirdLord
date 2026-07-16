@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis hildebrandti",
+  "usageKey": 2473837,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Kenya to Tanzania, southeastern Democratic Republic of the Congo, northeastern Zambia, and southern Malawi Breeding regions are AF. Breeding subregions are e, se."
+  }
 }

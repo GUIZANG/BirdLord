@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis garrula (Humboldt, 1805)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis garrula",
+  "usageKey": 5229446,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Woodlands and scrub of n Colombia Breeding regions are SA. Breeding subregions are nw Colombia."
+  }
+}

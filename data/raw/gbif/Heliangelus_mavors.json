@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus mavors Gould, 1848",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus mavors",
+  "usageKey": 2476711,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of ne Colombia to nw Venezuela (s Lara to Táchira) Breeding regions are SA. Breeding subregions are Colombia and Venezuela."
+  }
+}

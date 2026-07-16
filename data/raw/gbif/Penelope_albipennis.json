@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope albipennis",
+  "usageKey": 2482192,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Dry forests of nw Peru (Tumbes, Piura and Lambayeque) Breeding regions are SA. Breeding subregions are nw Peru."
+  }
 }

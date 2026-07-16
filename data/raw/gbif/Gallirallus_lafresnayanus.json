@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallirallus lafresnayanus J.Verreaux & Des Murs, 1860",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus lafresnayanus",
+  "usageKey": 2474547,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of New Caledonia (possibly extinct)"
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eriocnemis",
   "species": "Eriocnemis derbyi",
+  "usageKey": 5228538,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Central Andes of Colombia and nw Ecuador Breeding regions are SA. Breeding subregions are Colombia and nw Ecuador."
+  }
 }

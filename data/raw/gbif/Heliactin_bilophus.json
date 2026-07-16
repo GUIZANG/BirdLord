@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Heliactin",
   "species": "Heliactin bilophus",
+  "usageKey": 2476794,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Extreme s Suriname to interior Brazil and adjacent e Bolivia Breeding regions are SA. Breeding subregions are s Suriname and n Brazil; e, se Brazil to e Bolivia."
+  }
 }

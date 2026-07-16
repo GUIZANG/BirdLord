@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Heliodoxa",
   "species": "Heliodoxa imperatrix",
+  "usageKey": 2476953,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Pacific slope of sw Colombia to nw Ecuador Breeding regions are SA. Breeding subregions are wc Colombia to nw Ecuador."
+  }
 }

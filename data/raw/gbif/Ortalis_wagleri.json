@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis wagleri G.R.Gray, 1867",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis wagleri",
+  "usageKey": 5229452,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA. Breeding subregions are nw and w Mexico."
+  }
+}

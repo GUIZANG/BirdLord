@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chlorostilbon",
   "species": "Chlorostilbon assimilis",
+  "usageKey": 2476075,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Pacific slope of sw Costa Rica and Panama; Coiba and Pearl is. Breeding regions are MA. Breeding subregions are sw Costa Rica and Panama."
+  }
 }

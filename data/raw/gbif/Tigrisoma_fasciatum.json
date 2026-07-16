@@ -1,0 +1,16 @@
+{
+  "scientificName": "Tigrisoma fasciatum (Such, 1825)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Tigrisoma",
+  "species": "Tigrisoma fasciatum",
+  "usageKey": 2480868,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Costa Rica to n Bolivia and se SA."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Discosura",
   "species": "Discosura conversii",
+  "usageKey": 2476911,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Costa Rica to Panama, w Colombia and w Ecuador Breeding regions are MA, SA. Breeding subregions are Costa Rica to w Ecuador."
+  }
 }

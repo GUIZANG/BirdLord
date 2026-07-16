@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallinula chloropus (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallinula",
+  "species": "Gallinula chloropus",
+  "usageKey": 5228199,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL, AF, IO, OR, PO. Breeding subregions are widespread."
+  }
+}

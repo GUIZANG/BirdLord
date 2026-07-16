@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chlorostilbon",
   "species": "Chlorostilbon lucidus",
+  "usageKey": 5788555,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e, se, sc."
+  }
 }

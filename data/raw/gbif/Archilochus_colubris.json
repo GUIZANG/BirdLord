@@ -1,0 +1,16 @@
+{
+  "scientificName": "Archilochus colubris (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Archilochus",
+  "species": "Archilochus colubris",
+  "usageKey": 5228514,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Canada and US; winters Mexico to Panama Breeding regions are NA. Breeding subregions are sc, se Canada and c, e USA. Non breeding regions are MA."
+  }
+}

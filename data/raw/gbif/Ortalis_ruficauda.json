@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis ruficauda Jardine, 1847",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis ruficauda",
+  "usageKey": 5229447,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Colombia and Venezuela."
+  }
+}

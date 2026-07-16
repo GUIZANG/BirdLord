@@ -1,0 +1,16 @@
+{
+  "scientificName": "Casuarius casuarius (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Casuariiformes",
+  "family": "Casuariidae",
+  "genus": "Casuarius",
+  "species": "Casuarius casuarius",
+  "usageKey": 5231783,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Humid forests of ne Australia, New Guinea and Aru Islands Breeding regions are AU. Breeding subregions are Aru Is. (sw of New Guinea), New Guinea and e Cape York Pen., ne QLD (ne Australia)."
+  }
+}

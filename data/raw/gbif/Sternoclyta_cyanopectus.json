@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Sternoclyta",
   "species": "Sternoclyta cyanopectus",
+  "usageKey": 2476985,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of w Venezuela and coastal cordillera east to Miranda Breeding regions are SA. Breeding subregions are n Venezuela."
+  }
 }

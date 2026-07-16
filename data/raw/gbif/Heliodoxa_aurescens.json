@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Heliodoxa",
   "species": "Heliodoxa aurescens",
+  "usageKey": 2476943,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Colombia to n Bolivia, s Venezuela and w Amaz. Brazil Breeding regions are SA. Breeding subregions are w, c Amazonia."
+  }
 }

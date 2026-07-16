@@ -1,0 +1,16 @@
+{
+  "scientificName": "Fulica cristata Gmelin, 1789",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Fulica",
+  "species": "Fulica cristata",
+  "usageKey": 2474381,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "S Spain and Morocco; e and s Africa and Madagascar Breeding regions are PAL, AF. Breeding subregions are s Spain and Morocco, Ethiopia to Angola, Namibia and South Africa, Madagascar."
+  }
+}

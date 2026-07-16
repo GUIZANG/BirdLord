@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallirallus australis (Sparrman, 1786)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus australis",
+  "usageKey": 2474535,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are North, South, Stewart and satellites (New Zealand)."
+  }
+}

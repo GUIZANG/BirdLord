@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis ochropectus",
+  "usageKey": 2473859,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of Forêt du Day (Djibouti) Breeding regions are AF. Breeding subregions are montane Djibouti."
+  }
 }

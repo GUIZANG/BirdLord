@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis poliocephala (Wagler, 1830)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis poliocephala",
+  "usageKey": 5229451,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Semiarid w Mexico (c Jalisco and Michoacán to Chiapas) Breeding regions are MA. Breeding subregions are w and sw Mexico."
+  }
+}

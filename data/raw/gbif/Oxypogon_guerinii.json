@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Oxypogon",
   "species": "Oxypogon guerinii",
+  "usageKey": 5228550,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Páramo of E Andes of Colombia (south to Cundinamarca) Breeding regions are SA. Breeding subregions are e Colombia."
+  }
 }

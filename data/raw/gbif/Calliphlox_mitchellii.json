@@ -1,0 +1,16 @@
+{
+  "scientificName": "Calliphlox mitchellii (Bourcier, 1847)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Calliphlox",
+  "species": "Calliphlox mitchellii",
+  "usageKey": 2476368,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tropical e Panama (Darién) to w Colombia and sw Ecuador"
+  }
+}

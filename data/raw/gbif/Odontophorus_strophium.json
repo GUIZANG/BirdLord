@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Odontophorus",
   "species": "Odontophorus strophium",
+  "usageKey": 5228041,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Temp. E Andes of Colombia (Santander and Cundinamarca) Breeding regions are SA. Breeding subregions are Colombia."
+  }
 }

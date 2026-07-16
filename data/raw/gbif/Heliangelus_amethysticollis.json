@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus amethysticollis (d'Orbigny & Lafresnaye, 1838)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus amethysticollis",
+  "usageKey": 2476699,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are s Ecuador to nw Bolivia."
+  }
+}

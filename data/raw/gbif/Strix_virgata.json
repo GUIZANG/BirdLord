@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix virgata (Cassin, 1849)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix virgata",
+  "usageKey": 2497440,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are widespread."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Francolinus",
   "species": "Francolinus pictus",
+  "usageKey": 5227907,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR. Breeding subregions are India and Sri Lanka."
+  }
 }

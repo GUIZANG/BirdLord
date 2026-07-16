@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Megapodius",
   "species": "Megapodius cumingii",
+  "usageKey": 2482131,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR, AU. Breeding subregions are Philippines, Borneo and Sulawesi."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Anthracothorax viridis (Audebert & Vieillot, 1801)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Anthracothorax",
+  "species": "Anthracothorax viridis",
+  "usageKey": 2476728,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are Puerto Rico."
+  }
+}

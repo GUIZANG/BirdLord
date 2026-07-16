@@ -1,0 +1,16 @@
+{
+  "scientificName": "Aglaiocercus coelestis (Gould, 1861)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Aglaiocercus",
+  "species": "Aglaiocercus coelestis",
+  "usageKey": 2476385,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Colombia and Ecuador."
+  }
+}

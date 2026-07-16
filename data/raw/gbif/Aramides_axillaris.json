@@ -1,0 +1,16 @@
+{
+  "scientificName": "Aramides axillaris Lawrence, 1863",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Aramides",
+  "species": "Aramides axillaris",
+  "usageKey": 2474671,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Mexico to Ecuador, Belize and n SA."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Anthocephala",
   "species": "Anthocephala floriceps",
+  "usageKey": 5228486,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Santa Marta Mts. (ne Colombia)."
+  }
 }

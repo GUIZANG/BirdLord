@@ -1,0 +1,16 @@
+{
+  "scientificName": "Dendragapus fuliginosus (Ridgway, 1873)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Dendragapus",
+  "species": "Dendragapus fuliginosus",
+  "usageKey": 7340146,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are se Alaska to s California."
+  }
+}

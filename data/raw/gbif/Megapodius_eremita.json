@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Megapodius",
   "species": "Megapodius eremita",
+  "usageKey": 2482143,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Admiralty Is., New Britain, New Ireland and Solomon Is. Breeding regions are AU. Breeding subregions are Karkar (n of ne New Guinea), Bismarck Arch. to Solomon Is. (except Rennell and Temotu)."
+  }
 }

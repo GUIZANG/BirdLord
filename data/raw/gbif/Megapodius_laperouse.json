@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Megapodius",
   "species": "Megapodius laperouse",
+  "usageKey": 2482128,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PO. Breeding subregions are Palau (w Caroline Is.), Northern Mariana Is. and Guam (where extinct; w Micronesia)."
+  }
 }

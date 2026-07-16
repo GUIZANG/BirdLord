@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Schistes",
   "species": "Schistes geoffroyi",
+  "usageKey": 2476199,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Colombia, n Venezuela to e Peru and c Bolivia."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Cuculus crassirostris (Walden, 1872)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "genus": "Cuculus",
+  "species": "Cuculus crassirostris",
+  "usageKey": 5231925,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mountains of n and central Sulawesi Breeding regions are AU. Breeding subregions are Sulawesi."
+  }
+}

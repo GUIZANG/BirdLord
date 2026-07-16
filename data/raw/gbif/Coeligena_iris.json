@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Coeligena",
   "species": "Coeligena iris",
+  "usageKey": 2477043,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Ecuador and Peru."
+  }
 }

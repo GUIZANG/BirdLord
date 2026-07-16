@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix davidi (Sharpe, 1875)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix davidi",
+  "usageKey": 2497515,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mountains of central China (se Qinghai and Sichuan)"
+  }
+}

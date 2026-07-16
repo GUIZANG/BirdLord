@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Anthocephala",
   "species": "Anthocephala berlepschi",
+  "usageKey": 7516718,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "east slope of Central Andes of Colombia, in Tolima and northern Huila Breeding regions are SA. Breeding subregions are Magdalena Valley (c Colombia)."
+  }
 }

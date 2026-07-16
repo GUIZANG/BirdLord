@@ -1,0 +1,16 @@
+{
+  "scientificName": "Cuculus clamosus Latham, 1802",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Cuculiformes",
+  "family": "Cuculidae",
+  "genus": "Cuculus",
+  "species": "Cuculus clamosus",
+  "usageKey": 5231913,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are widespread."
+  }
+}

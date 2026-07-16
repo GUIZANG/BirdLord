@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eupetomena",
   "species": "Eupetomena cirrochloris",
+  "usageKey": 2476366,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Forest and scrub of e and central Brazil"
+  }
 }

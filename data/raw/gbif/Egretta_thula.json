@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta thula (Molina, 1782)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta thula",
+  "usageKey": 2480873,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "FLO; FAI; PIC*; GRA*; SJG; TER; SMG Breeding regions are NA, MA, SA. Breeding subregions are widespread."
+  }
+}

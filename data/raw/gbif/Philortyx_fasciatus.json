@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Philortyx",
   "species": "Philortyx fasciatus",
+  "usageKey": 2474170,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid w Mexico (sw Jalisco to se Guerrero, Morelos and Puebla) Breeding regions are MA. Breeding subregions are c Mexico."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Discosura popelairii (Du Bus de Gisignies, 1846)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Discosura",
+  "species": "Discosura popelairii",
+  "usageKey": 2476903,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Colombia to e Ecuador and ne Peru Breeding regions are SA. Breeding subregions are ec Colombia to se Peru and nw Bolivia."
+  }
+}

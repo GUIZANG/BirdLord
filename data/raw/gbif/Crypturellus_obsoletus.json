@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus obsoletus (Temminck, 1815)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus obsoletus",
+  "usageKey": 2477535,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are widespread."
+  }
+}

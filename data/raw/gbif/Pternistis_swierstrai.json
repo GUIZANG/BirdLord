@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis swierstrai",
+  "usageKey": 2473878,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of w Angola (Cuanza Sul to Huila) Breeding regions are AF. Breeding subregions are w Angola."
+  }
 }

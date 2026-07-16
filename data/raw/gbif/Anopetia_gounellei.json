@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Anopetia",
   "species": "Anopetia gounellei",
+  "usageKey": 2476149,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Lowlands of e Brazil (Piauí, Ceará and Bahia) Breeding regions are SA. Breeding subregions are e Brazil."
+  }
 }

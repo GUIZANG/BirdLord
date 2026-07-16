@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Urochroa",
   "species": "Urochroa leucura",
+  "usageKey": 8165005,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are s Colombia, e Ecuador and ne Peru."
+  }
 }

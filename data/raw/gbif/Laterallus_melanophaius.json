@@ -1,0 +1,16 @@
+{
+  "scientificName": "Laterallus melanophaius (Vieillot, 1819)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Laterallus",
+  "species": "Laterallus melanophaius",
+  "usageKey": 2474585,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are widespread."
+  }
+}

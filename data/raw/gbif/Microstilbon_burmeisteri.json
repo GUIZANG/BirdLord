@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Microstilbon",
   "species": "Microstilbon burmeisteri",
+  "usageKey": 2476691,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid scrub of e Bolivia and nw Argentina Breeding regions are SA. Breeding subregions are c Bolivia to nw Argentina."
+  }
 }

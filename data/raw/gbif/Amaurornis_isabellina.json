@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amaurornis isabellina (Schlegel, 1865)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Amaurornis",
+  "species": "Amaurornis isabellina",
+  "usageKey": 2474748,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Lowlands of Sulawesi Breeding regions are AU. Breeding subregions are Sulawesi."
+  }
+}

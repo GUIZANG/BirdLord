@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope ortoni",
+  "usageKey": 2482216,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "W slope of Andes of Colombia and Ecuador Breeding regions are SA. Breeding subregions are w Colombia and w Ecuador."
+  }
 }

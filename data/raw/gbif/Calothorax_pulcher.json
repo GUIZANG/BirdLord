@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Calothorax",
   "species": "Calothorax pulcher",
+  "usageKey": 2476569,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid scrub of s Mexico (Guerrero and s Puebla to e Oaxaca) Breeding regions are MA. Breeding subregions are sc Mexico."
+  }
 }

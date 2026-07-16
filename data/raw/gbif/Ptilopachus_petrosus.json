@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Ptilopachus",
   "species": "Ptilopachus petrosus",
+  "usageKey": 2474089,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are w."
+  }
 }

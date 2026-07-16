@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis ahantensis",
+  "usageKey": 2473853,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Discontinuous in lowlands of Senegambia to sw Nigeria Breeding regions are AF. Breeding subregions are Senegambia to sw Nigeria."
+  }
 }

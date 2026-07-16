@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus regalis Fitzpatrick, Willard & Terborgh, 1979",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus regalis",
+  "usageKey": 2476709,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are n Peru."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Laterallus exilis (Temminck, 1831)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Laterallus",
+  "species": "Laterallus exilis",
+  "usageKey": 2474589,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Guatemala and Belize to n Bolivia, Amazonian and e Brazil Breeding regions are MA, SA. Breeding subregions are Guatemala through Amazonia and se SA."
+  }
+}

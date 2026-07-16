@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Callipepla",
   "species": "Callipepla gambelii",
+  "usageKey": 5228072,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, MA. Breeding subregions are sw USA and nw Mexico."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eupetomena",
   "species": "Eupetomena macroura",
+  "usageKey": 2476667,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are ne, e, c."
+  }
 }

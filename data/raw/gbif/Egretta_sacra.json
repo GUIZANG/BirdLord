@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta sacra (Gmelin, 1789)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta sacra",
+  "usageKey": 2480899,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR, AU. Breeding subregions are coastal s Bangladesh and Andaman Is. to Ryukyu Is. (s Japan), Australasia (except s outlying is.), Melanesia to Tuamotu Arch. (e Polynesia)."
+  }
+}

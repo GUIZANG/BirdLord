@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Francolinus",
   "species": "Francolinus francolinus",
+  "usageKey": 5227919,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL, OR. Breeding subregions are Asia Minor to Bangladesh."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Aepypodius",
   "species": "Aepypodius arfakianus",
+  "usageKey": 2482104,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are New Guinea."
+  }
 }

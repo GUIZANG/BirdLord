@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba eversmanni Bonaparte, 1856",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba eversmanni",
+  "usageKey": 2495464,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "NE Iran to Siberia, nw India and extreme w China Breeding regions are PAL. Breeding subregions are Iran to nw China. Non breeding regions are nw India, Pakistan and Iran."
+  }
+}

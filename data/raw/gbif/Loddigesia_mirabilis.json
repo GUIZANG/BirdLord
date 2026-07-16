@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Loddigesia",
   "species": "Loddigesia mirabilis",
+  "usageKey": 5228461,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of n Peru (along east bank of Río Utcubamba) Breeding regions are SA. Breeding subregions are n Peru."
+  }
 }

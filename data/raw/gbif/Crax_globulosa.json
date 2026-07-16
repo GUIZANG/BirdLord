@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Crax",
   "species": "Crax globulosa",
+  "usageKey": 2482171,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Humid se Colombia to n Bolivia and w Amazonian Brazil Breeding regions are SA. Breeding subregions are w Amazonia."
+  }
 }

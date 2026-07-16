@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis canicollis (Wagler, 1830)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis canicollis",
+  "usageKey": 5229443,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are c."
+  }
+}

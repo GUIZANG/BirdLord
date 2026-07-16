@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallirallus insignis (P.L.Sclater, 1880)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus insignis",
+  "usageKey": 2474540,
+  "matchType": "EXACT",
+  "confidence": 97,
+  "sections": {
+    "distribution": "Forests of New Britain I. (Bismarck Archipelago)"
+  }
+}

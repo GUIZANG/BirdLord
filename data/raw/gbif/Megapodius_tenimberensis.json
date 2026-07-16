@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Megapodius",
   "species": "Megapodius tenimberensis",
+  "usageKey": 2482125,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Tanimbar Is. (s Moluccas)."
+  }
 }

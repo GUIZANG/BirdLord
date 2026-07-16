@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Stephanoxis",
   "species": "Stephanoxis lalandi",
+  "usageKey": 2476048,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Brazil (s Minas Gerais to Espírito Santo and ne São Paulo) Breeding regions are SA. Breeding subregions are e Brazil."
+  }
 }

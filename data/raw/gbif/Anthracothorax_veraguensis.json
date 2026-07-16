@@ -1,0 +1,16 @@
+{
+  "scientificName": "Anthracothorax veraguensis Reichenbach, 1855",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Anthracothorax",
+  "species": "Anthracothorax veraguensis",
+  "usageKey": 2476714,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "W Panama (Chiriquí to s Coclé) and adjacent islands Breeding regions are MA. Breeding subregions are Pacific lowlands of sw Costa Rica (Puntarenas) to c Panama (Chiriquí to s Coclé)."
+  }
+}

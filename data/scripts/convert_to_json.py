@@ -1,9 +1,8 @@
-"""Merge raw Wikidata / GBIF / Wikipedia(DBpedia) data into unified bird JSON.
+"""Merge raw Wikidata / GBIF data into unified bird JSON for the RAG layer.
 
 Reads:
-    data/raw/wikidata/birds_wikidata.json
-    data/raw/gbif/<scientific_name>.json
-    data/raw/wikipedia/<name>.json
+    data/raw/wikidata/birds_wikidata.json   (name, scientific name, image, description)
+    data/raw/gbif/<scientific_name>.json     (taxonomy + English descriptive sections)
 
 Writes:
     data/processed/birds.json        (merged, unified schema)
@@ -64,34 +63,38 @@ def build_records() -> list[dict]:
 
         sources: list[str] = ["Wikidata"]
 
-        # --- GBIF taxonomy ---
-        family = order = ""
-        gbif = load_json(GBIF_DIR / f"{safe_filename(sci)}.json")
-        if gbif:
-            family = gbif.get("family", "") or ""
-            order = gbif.get("order", "") or ""
-            if family or order:
-                sources.append("GBIF")
-
-        # --- Wikipedia abstract (via DBpedia) ---
-        description = clean_text(sp.get("description", ""))   # wikidata short desc fallback
+        # --- description: prefer the full Wikipedia paragraph, else Wikidata one-liner ---
+        description = clean_text(sp.get("description", ""))
         habitat = behavior = diet = distribution = conservation = ""
 
-        wiki = load_json(WIKIPEDIA_DIR / f"{safe_filename(name)}.json")
-        if wiki is None and name != sci:
-            wiki = load_json(WIKIPEDIA_DIR / f"{safe_filename(sci)}.json")
-
+        wiki = load_json(WIKIPEDIA_DIR / f"{safe_filename(sci)}.json")
         if wiki and wiki.get("text"):
-            abstract = clean_text(wiki["text"])
-            if abstract:
-                description = abstract
-                fields = extract_fields(abstract)
+            full = clean_text(wiki["text"])
+            if full:
+                description = full
+                # heuristic split of the paragraph into schema fields (empty if absent)
+                fields = extract_fields(full)
                 habitat = fields["habitat"]
                 behavior = fields["behavior"]
                 diet = fields["diet"]
                 distribution = fields["distribution"]
                 conservation = fields["conservation"]
                 sources.append("Wikipedia")
+
+        # --- GBIF taxonomy + English descriptive sections (fills gaps only) ---
+        family = order = ""
+        gbif = load_json(GBIF_DIR / f"{safe_filename(sci)}.json")
+        if gbif:
+            family = gbif.get("family", "") or ""
+            order = gbif.get("order", "") or ""
+            sections = gbif.get("sections", {}) or {}
+            habitat = habitat or clean_text(sections.get("habitat", ""))
+            behavior = behavior or clean_text(sections.get("behavior", ""))
+            diet = diet or clean_text(sections.get("diet", ""))
+            distribution = distribution or clean_text(sections.get("distribution", ""))
+            conservation = conservation or clean_text(sections.get("conservation", ""))
+            if family or order:
+                sources.append("GBIF")
 
         records.append({
             "name": name,
@@ -135,10 +138,13 @@ def main() -> None:
     clean_file.write_text(json.dumps(cleaned, ensure_ascii=False, indent=2), encoding="utf-8")
     log.info("wrote %d clean records -> %s", len(cleaned), clean_file.name)
 
-    with_wiki = sum(1 for r in cleaned if "Wikipedia" in r["source"])
     with_gbif = sum(1 for r in cleaned if "GBIF" in r["source"])
-    log.info("clean set: %d total | %d w/ Wikipedia text | %d w/ GBIF taxonomy",
-             len(cleaned), with_wiki, with_gbif)
+    with_sections = sum(
+        1 for r in cleaned
+        if any(r[f] for f in ("habitat", "behavior", "diet", "distribution", "conservation"))
+    )
+    log.info("clean set: %d total | %d w/ GBIF taxonomy | %d w/ >=1 descriptive section",
+             len(cleaned), with_gbif, with_sections)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Tigrisoma lineatum (Boddaert, 1783)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Tigrisoma",
+  "species": "Tigrisoma lineatum",
+  "usageKey": 2480869,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are widespread."
+  }
+}

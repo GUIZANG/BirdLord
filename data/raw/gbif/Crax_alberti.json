@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Crax",
   "species": "Crax alberti",
+  "usageKey": 2482178,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Humid forests of n Colombia Breeding regions are SA. Breeding subregions are n Colombia."
+  }
 }

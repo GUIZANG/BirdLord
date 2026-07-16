@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Meleagris",
   "species": "Meleagris ocellata",
+  "usageKey": 5227755,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "SE Mexico (Yucatán Pen.) to n Guatemala (Petén) and Belize Breeding regions are MA. Breeding subregions are se Mexico, Belize and Guatemala."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chrysuronia",
   "species": "Chrysuronia brevirostris",
+  "usageKey": 10969345,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are n."
+  }
 }

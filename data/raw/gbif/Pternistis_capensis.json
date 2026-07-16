@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis capensis",
+  "usageKey": 2473807,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "South Africa (riverine scrub of s and w Cape Province) Breeding regions are AF. Breeding subregions are w, sw South Africa."
+  }
 }

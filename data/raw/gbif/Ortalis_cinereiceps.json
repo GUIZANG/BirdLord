@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis cinereiceps G.R.Gray, 1867",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis cinereiceps",
+  "usageKey": 5229450,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Honduras to n Colombia."
+  }
+}

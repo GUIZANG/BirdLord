@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Discosura",
   "species": "Discosura longicaudus",
+  "usageKey": 2476905,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tropical s Venezuela to the Guianas and e Brazil Breeding regions are SA. Breeding subregions are c, s Venezuela, n, e Brazil and the Guianas."
+  }
 }

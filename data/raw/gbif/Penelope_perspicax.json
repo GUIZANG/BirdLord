@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope perspicax",
+  "usageKey": 2482224,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "central Cauca Valley, Colombia, in both the western and central Andes; formerly (?) also on the west slope of the western Andes Breeding regions are SA. Breeding subregions are w Colombia."
+  }
 }

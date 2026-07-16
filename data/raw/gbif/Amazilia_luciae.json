@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amazilia luciae (Lawrence, 1868)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Amazilia",
+  "species": "Amazilia luciae",
+  "usageKey": 2476456,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid interior valleys of n and central Honduras Breeding regions are MA. Breeding subregions are Honduras."
+  }
+}

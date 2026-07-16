@@ -1,0 +1,17 @@
+{
+  "scientificName": "Aramides calopterus P.L.Sclater & Salvin, 1878",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Aramides",
+  "species": "Aramides calopterus",
+  "usageKey": 2474656,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Ecuador to ne Peru (Loreto) and w Amazonian Brazil Breeding regions are SA. Breeding subregions are w Amazonia.",
+    "conservation": "Rare, poorly known and considered Near Threatened in Ecuador (Freile et al. 2019), but with a concentration of historical specimens (Chapman 1926, Norton 1965) and recent records in the Volcán Sumaco region of Napo and Orellana provinces (Ridgely & Greenfield 2001, Vaca et al. 2006)."
+  }
+}

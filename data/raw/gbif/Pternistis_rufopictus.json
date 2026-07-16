@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis rufopictus",
+  "usageKey": 2473863,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "NW Tanzania (Lake Victoria to Serengeti and s to Wembere) Breeding regions are AF. Breeding subregions are nw Tanzania."
+  }
 }

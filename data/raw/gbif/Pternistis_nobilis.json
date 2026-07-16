@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis nobilis",
+  "usageKey": 2473901,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "montane forests of eastern Democratic Republic of the Congo, southwestern Uganda, and Rwanda Breeding regions are AF. Breeding subregions are e DR Congo, sw Uganda, Rwanda and Burundi."
+  }
 }

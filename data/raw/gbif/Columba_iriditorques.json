@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba iriditorques Cassin, 1856",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba iriditorques",
+  "usageKey": 5231851,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Sierra Leone to northwestern Angola, Democratic Republic of the Congo, southwestern Uganda, and Rwanda Breeding regions are AF. Breeding subregions are Guinea and Sierra Leone to Uganda, DR Congo and Angola."
+  }
+}

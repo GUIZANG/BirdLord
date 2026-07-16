@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis klossi Richmond, 1902",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis klossi",
+  "usageKey": 5788519,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR. Breeding subregions are Great Nicobar I. (s Nicobar Is.)."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta dimorpha Hartert, 1914",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta dimorpha",
+  "usageKey": 2480879,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are e, Europa (w of s Madagascar, Mozambique Channel), Aldabra group (sw Seychelles) and Madagascar."
+  }
+}

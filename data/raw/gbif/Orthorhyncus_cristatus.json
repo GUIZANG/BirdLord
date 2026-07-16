@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Orthorhyncus",
   "species": "Orthorhyncus cristatus",
+  "usageKey": 2476284,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are Puerto Rico and Lesser Antilles."
+  }
 }

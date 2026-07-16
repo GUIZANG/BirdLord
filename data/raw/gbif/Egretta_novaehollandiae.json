@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta novaehollandiae (Latham, 1790)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta novaehollandiae",
+  "usageKey": 2480897,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Timor (e Lesser Sundas), Australasia to New Caledonia, Fiji and Tonga (sw, sc Polynesia). Non breeding regions are to Java, n Sulawesi, s New Guinea and Solomon Is.."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Tinamidae",
   "genus": "Eudromia",
   "species": "Eudromia formosa",
+  "usageKey": 5228703,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Paraguay and n Argentina."
+  }
 }

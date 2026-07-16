@@ -1,0 +1,16 @@
+{
+  "scientificName": "Metallura iracunda Wetmore, 1946",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Metallura",
+  "species": "Metallura iracunda",
+  "usageKey": 2476870,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are n Colombia and Venezuela."
+  }
+}

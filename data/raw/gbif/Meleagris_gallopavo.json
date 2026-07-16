@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Meleagris",
   "species": "Meleagris gallopavo",
+  "usageKey": 9606290,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, MA. Breeding subregions are s Canada, USA and n Mexico."
+  }
 }

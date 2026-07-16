@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Klais",
   "species": "Klais guimeti",
+  "usageKey": 2476226,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are e Honduras to w, n Amazonia."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Coeligena",
   "species": "Coeligena torquata",
+  "usageKey": 4849020,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are se Peru to Bolivia."
+  }
 }

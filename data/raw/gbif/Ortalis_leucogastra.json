@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis leucogastra (Gould, 1843)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis leucogastra",
+  "usageKey": 5229440,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Pacific slope of s Mexico (Chiapas) to nw Costa Rica Breeding regions are MA. Breeding subregions are s Mexico to Nicaragua."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Odontophorus",
   "species": "Odontophorus guttatus",
+  "usageKey": 5228048,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of se Mexico to extreme w Panama Breeding regions are MA. Breeding subregions are s Mexico to Panama."
+  }
 }

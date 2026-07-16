@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliomaster squamosus (Temminck, 1823)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliomaster",
+  "species": "Heliomaster squamosus",
+  "usageKey": 2476993,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Brazil (Pernambuco to Bahia, Goiás and São Paulo) Breeding regions are SA. Breeding subregions are e, se Brazil."
+  }
+}

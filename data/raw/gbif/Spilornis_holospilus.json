@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis holospilus (Vigors, 1831)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis holospilus",
+  "usageKey": 2480429,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of larger Philippine Islands (except Palawan) Breeding regions are OR. Breeding subregions are Philippines (except Palawan group)."
+  }
+}

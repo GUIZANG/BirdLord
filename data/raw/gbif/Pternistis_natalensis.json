@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis natalensis",
+  "usageKey": 2473804,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Zambia and Mozambique to Cape Province Breeding regions are AF. Breeding subregions are s Zambia and Zimbabwe to w Mozambique and ne South Africa."
+  }
 }

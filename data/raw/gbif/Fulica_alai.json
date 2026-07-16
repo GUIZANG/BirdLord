@@ -1,0 +1,16 @@
+{
+  "scientificName": "Fulica alai Peale, 1848",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Fulica",
+  "species": "Fulica alai",
+  "usageKey": 2474386,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PO. Breeding subregions are Hawaiian Is.."
+  }
+}

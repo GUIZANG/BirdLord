@@ -1,0 +1,16 @@
+{
+  "scientificName": "Tetrao urogallus Linnaeus, 1758",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Tetrao",
+  "species": "Tetrao urogallus",
+  "usageKey": 2473577,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are nw, nc."
+  }
+}

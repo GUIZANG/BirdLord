@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amazilia viridicauda (von Berlepsch, 1883)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Elliotomyia",
+  "species": "Elliotomyia viridicauda",
+  "usageKey": 2476408,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "E slope of Andes of Peru (s Huánuco to s Puno)"
+  }
+}

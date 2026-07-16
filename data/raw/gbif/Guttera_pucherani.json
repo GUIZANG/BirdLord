@@ -7,6 +7,10 @@
   "family": "Numididae",
   "genus": "Guttera",
   "species": "Guttera pucherani",
+  "usageKey": 2473325,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are sw Somalia to c Tanzania, Zanzibar and Tumbatu I.."
+  }
 }

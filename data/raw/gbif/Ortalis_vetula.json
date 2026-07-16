@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis vetula (Wagler, 1830)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis vetula",
+  "usageKey": 5229429,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, MA. Breeding subregions are s Texas to nw Costa Rica."
+  }
+}

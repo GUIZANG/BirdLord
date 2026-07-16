@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus strigulosus (Temminck, 1815)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus strigulosus",
+  "usageKey": 2477559,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Peru and nw Bolivia through s Amazonian Brazil."
+  }
+}

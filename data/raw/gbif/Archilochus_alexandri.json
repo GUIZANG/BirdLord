@@ -1,0 +1,16 @@
+{
+  "scientificName": "Archilochus alexandri (Bourcier & Mulsant, 1846)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Archilochus",
+  "species": "Archilochus alexandri",
+  "usageKey": 5228513,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid sw British Columbia to nw Mexico; winters to s Mexico Breeding regions are NA. Breeding subregions are sw Canada, w USA and n, nw Mexico. Non breeding regions are w Mexico."
+  }
+}

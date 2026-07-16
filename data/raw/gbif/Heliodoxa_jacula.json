@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliodoxa jacula Gould, 1850",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliodoxa",
+  "species": "Heliodoxa jacula",
+  "usageKey": 2476948,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Costa Rica to Ecuador."
+  }
+}

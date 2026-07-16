@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis columbiana Hellmayr, 1906",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis columbiana",
+  "usageKey": 5229460,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "N and central Colombia Breeding regions are SA. Breeding subregions are nc Colombia."
+  }
+}

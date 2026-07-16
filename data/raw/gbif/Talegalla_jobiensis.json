@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Talegalla",
   "species": "Talegalla jobiensis",
+  "usageKey": 2482156,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Yapen (Geelvink Bay is., nw New Guinea) and n, se New Guinea."
+  }
 }

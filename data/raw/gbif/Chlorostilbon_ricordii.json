@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Riccordia",
   "species": "Riccordia ricordii",
+  "usageKey": 2476064,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Cuba, Isle of Pines, Grand Bahama, Great Abaco and Andros"
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Riccordia",
   "species": "Riccordia bicolor",
+  "usageKey": 2476236,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Lesser Antilles (mountains of Dominica and Martinique)"
+  }
 }

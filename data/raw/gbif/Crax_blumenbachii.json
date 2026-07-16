@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Crax",
   "species": "Crax blumenbachii",
+  "usageKey": 2482179,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Lowland forests of se Brazil (on verge of extinction) Breeding regions are SA. Breeding subregions are se Brazil."
+  }
 }

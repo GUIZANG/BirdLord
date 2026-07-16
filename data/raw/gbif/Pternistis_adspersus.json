@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis adspersus",
+  "usageKey": 2473845,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "S Angola to Namibia, Botswana, sw Zambia and w Zimbabwe Breeding regions are AF. Breeding subregions are sw Angola, n Namibia and Botswana to sw Zambia, nw Zimbabwe and nc South Africa."
+  }
 }

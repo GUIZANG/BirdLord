@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix uralensis Pallas, 1771",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix uralensis",
+  "usageKey": 2497509,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are widespread."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chlorostilbon",
   "species": "Chlorostilbon stenurus",
+  "usageKey": 2476069,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Venezuela, Colombia and ne Ecuador."
+  }
 }

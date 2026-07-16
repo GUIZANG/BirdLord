@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Stephanoxis",
   "species": "Stephanoxis loddigesii",
+  "usageKey": 8414477,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "E Paraguay and ne Argentina (Misiones) to s Brazil Breeding regions are SA. Breeding subregions are e Paraguay, s Brazil and ne Argentina."
+  }
 }

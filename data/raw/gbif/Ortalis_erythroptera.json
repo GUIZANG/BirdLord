@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis erythroptera P.L.Sclater & Salvin, 1870",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis erythroptera",
+  "usageKey": 5229435,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are w Ecuador and nw Peru."
+  }
+}

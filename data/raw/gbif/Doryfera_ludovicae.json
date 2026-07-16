@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Doryfera",
   "species": "Doryfera ludovicae",
+  "usageKey": 2476971,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Costa Rica to Venezuela and nw Bolivia."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Colinus",
   "species": "Colinus cristatus",
+  "usageKey": 5228112,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Costa Rica through n SA."
+  }
 }

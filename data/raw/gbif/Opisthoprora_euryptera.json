@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Opisthoprora",
   "species": "Opisthoprora euryptera",
+  "usageKey": 2476693,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "C Andes of Colombia to n Peru (Amazonas to La Libertad) Breeding regions are SA. Breeding subregions are Colombia to n Peru."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pauxi",
   "species": "Pauxi unicornis",
+  "usageKey": 2482267,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E slope of Andes of central Bolivia Breeding regions are SA. Breeding subregions are c Bolivia."
+  }
 }

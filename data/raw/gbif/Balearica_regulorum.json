@@ -1,0 +1,16 @@
+{
+  "scientificName": "Balearica regulorum (E.T.Bennett, 1834)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Gruidae",
+  "genus": "Balearica",
+  "species": "Balearica regulorum",
+  "usageKey": 5228229,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are e, se."
+  }
+}

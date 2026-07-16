@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eugenes",
   "species": "Eugenes spectabilis",
+  "usageKey": 8212880,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of Costa Rica and w Panama Breeding regions are MA. Breeding subregions are Costa Rica to w Panama."
+  }
 }

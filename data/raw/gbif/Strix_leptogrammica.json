@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix leptogrammica Temminck, 1832",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix leptogrammica",
+  "usageKey": 2497546,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR. Breeding subregions are widespread."
+  }
+}

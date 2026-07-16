@@ -1,0 +1,16 @@
+{
+  "scientificName": "Rissa tridactyla (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Charadriiformes",
+  "family": "Laridae",
+  "genus": "Rissa",
+  "species": "Rissa tridactyla",
+  "usageKey": 2481205,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "COR; FLO; FAI; PIC; GRA; SJG; TER; SMG; SMR Breeding regions are PAL, NA. Breeding subregions are high Arctic to temperate n coasts, from Greenland, Iceland, w, nw Europe, Svalbard (n of Norway), n Siberian is. to Sakhalin, Kamchatka, Kuril and Commander is. (e Russia); Aleutian and Bering Sea is., w, sw Alaska mainland; Canadian high Arctic (ne Canada), Gulf of St. Lawrence and Newfoundland (se Canada). Non breeding regions are w North Atlantic coast and coastal waters s to Virginia; mid-Atlantic Ridge to Azores; North Sea; Japan, Korean Pen., se Alaska to s California (USA)."
+  }
+}

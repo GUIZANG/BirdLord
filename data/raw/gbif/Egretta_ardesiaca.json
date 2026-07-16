@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta ardesiaca (Wagler, 1827)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta ardesiaca",
+  "usageKey": 2480878,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Locally in Africa south of the Sahara and Madagascar Breeding regions are AF. Breeding subregions are widespread s of the Sahara."
+  }
+}

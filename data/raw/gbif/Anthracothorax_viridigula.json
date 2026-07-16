@@ -1,0 +1,16 @@
+{
+  "scientificName": "Anthracothorax viridigula (Boddaert, 1783)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Anthracothorax",
+  "species": "Anthracothorax viridigula",
+  "usageKey": 2476719,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "NE Venezuela to the Guianas and n Brazil; Trinidad Breeding regions are SA. Breeding subregions are ne Venezuela, the Guianas and ne Brazil."
+  }
+}

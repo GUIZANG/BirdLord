@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta gularis (Bosc, 1792)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta gularis",
+  "usageKey": 2480898,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "SMG Breeding regions are AF, PAL, OR. Breeding subregions are w AF, ne AF to w India and Sri Lanka. occurs in Africa and it is a textbook example of a transoceanic vagrant recorded for Fernando de Noronha / PE in two separate occasions in 1996 and 2004 (Silva-e-Silva & Olmos, 2006) and in the Saint Peter and Saint Paul Archipelago in 2006. Both individuals recorded in this last place remained there healthy and feeding for at least eight months from February to September (Fedrizzi et al., 2007). There is also an additional photographic record for Fernando de Noronha in December 2006 (WikiAves, 2016)."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Eriocnemis godini (Bourcier, 1851)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Eriocnemis",
+  "species": "Eriocnemis godini",
+  "usageKey": 5228535,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of nw Ecuador and (?) sw Colombia Breeding regions are SA. Breeding subregions are nw Ecuador."
+  }
+}

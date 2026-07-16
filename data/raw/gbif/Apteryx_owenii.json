@@ -7,6 +7,10 @@
   "family": "Apterygidae",
   "genus": "Apteryx",
   "species": "Apteryx owenii",
+  "usageKey": 2495142,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Kapiti I., South I. and formerly North I. (New Zealand) Breeding regions are AU. Breeding subregions are Kapiti I. (off sw North I.) and other predator-free satellites (New Zealand)."
+  }
 }

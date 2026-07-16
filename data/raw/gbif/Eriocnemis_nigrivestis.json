@@ -1,0 +1,16 @@
+{
+  "scientificName": "Eriocnemis nigrivestis (Bourcier & Mulsant, 1852)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Eriocnemis",
+  "species": "Eriocnemis nigrivestis",
+  "usageKey": 5228530,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of n Ecuador (Pichincha, Atacazo and Imbabura) Breeding regions are SA. Breeding subregions are nw Ecuador."
+  }
+}

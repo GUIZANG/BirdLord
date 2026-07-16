@@ -1,0 +1,16 @@
+{
+  "scientificName": "Calothorax lucifer (Swainson, 1827)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Calothorax",
+  "species": "Calothorax lucifer",
+  "usageKey": 2476570,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid mountains of sw US and n Mexico; winters to s Mexico Breeding regions are NA. Breeding subregions are sw USA to c Mexico."
+  }
+}

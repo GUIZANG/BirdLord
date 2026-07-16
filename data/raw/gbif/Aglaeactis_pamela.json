@@ -1,0 +1,16 @@
+{
+  "scientificName": "Aglaeactis pamela (d'Orbigny, 1838)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Aglaeactis",
+  "species": "Aglaeactis pamela",
+  "usageKey": 2476311,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of w Bolivia (La Paz and Cochabamba) Breeding regions are SA. Breeding subregions are Bolivia."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope argyrotis",
+  "usageKey": 2482208,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Colombia and Venezuela."
+  }
 }

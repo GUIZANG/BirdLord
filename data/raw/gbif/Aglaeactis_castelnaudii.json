@@ -1,0 +1,16 @@
+{
+  "scientificName": "Aglaeactis castelnaudii (Bourcier & Mulsant, 1848)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Aglaeactis",
+  "species": "Aglaeactis castelnaudii",
+  "usageKey": 2476304,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Peru."
+  }
+}

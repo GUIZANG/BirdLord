@@ -1,0 +1,16 @@
+{
+  "scientificName": "Casuarius bennetti Gould, 1857",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Casuariiformes",
+  "family": "Casuariidae",
+  "genus": "Casuarius",
+  "species": "Casuarius bennetti",
+  "usageKey": 5231784,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Yapen (Geelvink Bay is., nw New Guinea), New Guinea and New Britain (se Bismarck Arch.)."
+  }
+}

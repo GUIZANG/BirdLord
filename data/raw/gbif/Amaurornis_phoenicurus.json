@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amaurornis phoenicurus (Pennant, 1769)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Amaurornis",
+  "species": "Amaurornis phoenicurus",
+  "usageKey": 2474732,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR, AU. Breeding subregions are Pakistan and Maldives through e China, Philippines, Wallacea and Indonesian Arch.."
+  }
+}

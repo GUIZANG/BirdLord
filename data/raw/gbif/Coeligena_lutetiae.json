@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Coeligena",
   "species": "Coeligena lutetiae",
+  "usageKey": 2477040,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Central Andes of Colombia to Ecuador and extreme nw Peru Breeding regions are SA. Breeding subregions are Colombia to Peru."
+  }
 }

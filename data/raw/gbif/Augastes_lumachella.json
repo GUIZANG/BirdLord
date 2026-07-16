@@ -1,0 +1,16 @@
+{
+  "scientificName": "Augastes lumachella (R.Lesson, 1839)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Augastes",
+  "species": "Augastes lumachella",
+  "usageKey": 2476276,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Locally in ne Brazilian plateaux (Bahia and Minas Gerais) Breeding regions are SA. Breeding subregions are e Brazil."
+  }
+}

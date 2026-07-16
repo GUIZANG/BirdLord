@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus ptaritepui J.T.Zimmer & Phelps, 1945",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus ptaritepui",
+  "usageKey": 2477506,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tepuis of s Venezuela (Ptari-tepui and Sororopán-tepui) Breeding regions are SA. Breeding subregions are Venezuela."
+  }
+}

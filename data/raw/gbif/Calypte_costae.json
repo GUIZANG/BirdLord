@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Calypte",
   "species": "Calypte costae",
+  "usageKey": 2476675,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid sw US to s Baja California and nw Mexico Breeding regions are NA, MA. Breeding subregions are sw USA and nw Mexico. Non breeding regions are w Mexico."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pipile",
   "species": "Pipile jacutinga",
+  "usageKey": 2482303,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Brazil (Bahia) to se Paraguay and ne Argentina Breeding regions are SA. Breeding subregions are se Brazil, ne Argentina and se Paraguay."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis icterorhynchus",
+  "usageKey": 2473843,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Central African Republic to southern Sudan, northern Democratic Republic of the Congo, and western Uganda Breeding regions are AF. Breeding subregions are s Chad and sw Sudan to n DR Congo and w Uganda."
+  }
 }

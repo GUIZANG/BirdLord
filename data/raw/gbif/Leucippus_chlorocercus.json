@@ -1,0 +1,16 @@
+{
+  "scientificName": "Leucippus chlorocercus Gould, 1866",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Talaphorus",
+  "species": "Talaphorus chlorocercus",
+  "usageKey": 2476231,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "Extreme se Colombia to e Ecuador, ne Peru and nw Brazil"
+  }
+}

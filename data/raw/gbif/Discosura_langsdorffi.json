@@ -1,0 +1,16 @@
+{
+  "scientificName": "Discosura langsdorffi (Temminck, 1821)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Discosura",
+  "species": "Discosura langsdorffi",
+  "usageKey": 2476907,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are w Amazonia and se Brazil."
+  }
+}

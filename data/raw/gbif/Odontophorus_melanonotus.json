@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Odontophorus",
   "species": "Odontophorus melanonotus",
+  "usageKey": 5228049,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of nw Ecuador and adjacent sw Colombia Breeding regions are SA. Breeding subregions are sw Colombia and nw Ecuador."
+  }
 }

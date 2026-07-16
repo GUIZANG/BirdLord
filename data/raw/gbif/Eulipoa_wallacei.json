@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Eulipoa",
   "species": "Eulipoa wallacei",
+  "usageKey": 2482112,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Moluccas and Misool I. Breeding regions are AU. Breeding subregions are n, c Moluccas and Misool (Raja Ampat Is., nw of New Guinea)."
+  }
 }

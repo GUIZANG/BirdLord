@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eulidia",
   "species": "Eulidia yarrellii",
+  "usageKey": 2476046,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid s Peru (Tacna and Moquegua) to n Chile (Arica) Breeding regions are SA. Breeding subregions are s Peru and n Chile."
+  }
 }

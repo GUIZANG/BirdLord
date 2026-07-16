@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Coeligena",
   "species": "Coeligena bonapartei",
+  "usageKey": 4849021,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are w Venezuela."
+  }
 }

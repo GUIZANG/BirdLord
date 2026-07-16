@@ -1,0 +1,16 @@
+{
+  "scientificName": "Metallura phoebe (R.Lesson & Delattre, 1839)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Metallura",
+  "species": "Metallura phoebe",
+  "usageKey": 2476871,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of n Peru (Cajamarca) to extreme n Chile Breeding regions are SA. Breeding subregions are Peru."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis jacksoni",
+  "usageKey": 2473782,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of w and central Kenya Breeding regions are AF. Breeding subregions are w, c Kenya."
+  }
 }

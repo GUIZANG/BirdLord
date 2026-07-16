@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Androdon",
   "species": "Androdon aequatorialis",
+  "usageKey": 2476330,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Humid e Panama to w Colombia (Chocó) and nw Ecuador Breeding regions are MA, SA. Breeding subregions are e Panama to nw Ecuador."
+  }
 }

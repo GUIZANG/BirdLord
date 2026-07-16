@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Chamaepetes",
   "species": "Chamaepetes goudotii",
+  "usageKey": 2482183,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Colombia to Bolivia."
+  }
 }

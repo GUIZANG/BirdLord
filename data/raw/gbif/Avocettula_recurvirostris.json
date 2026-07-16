@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Avocettula",
   "species": "Avocettula recurvirostris",
+  "usageKey": 2476721,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "SE Venezuela to the Guianas and n-central Brazil; e Ecuador Breeding regions are SA. Breeding subregions are Amazonia."
+  }
 }

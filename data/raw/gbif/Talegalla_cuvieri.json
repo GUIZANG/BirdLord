@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Talegalla",
   "species": "Talegalla cuvieri",
+  "usageKey": 2482159,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Misool and Salawati (Raja Ampat Is., nw of New Guinea), Bird's Head and Neck (n sector) and wc New Guinea."
+  }
 }

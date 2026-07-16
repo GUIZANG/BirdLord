@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Oreortyx",
   "species": "Oreortyx pictus",
+  "usageKey": 2474320,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "montane areas in western North America, from Washington south through the Cascades, coast ranges, and Sierra Nevada to northern Mexico (Baja California) Breeding regions are NA, MA. Breeding subregions are sw Canada to Baja California."
+  }
 }

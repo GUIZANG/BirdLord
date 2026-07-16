@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis araucuan (Spix, 1825)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis araucuan",
+  "usageKey": 5229455,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Brazil."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallirallus sylvestris (P.L.Sclater, 1870)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus sylvestris",
+  "usageKey": 2474544,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Highlands of Lord Howe I. (on verge of extinction)"
+  }
+}

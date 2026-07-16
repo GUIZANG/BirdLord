@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliodoxa branickii (Taczanowski, 1874)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliodoxa",
+  "species": "Heliodoxa branickii",
+  "usageKey": 2476944,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andean foothills of e Peru and (?) nw Bolivia Breeding regions are SA. Breeding subregions are se Peru."
+  }
+}

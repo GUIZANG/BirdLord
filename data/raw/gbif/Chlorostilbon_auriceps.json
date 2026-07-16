@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Cynanthus",
   "species": "Cynanthus auriceps",
+  "usageKey": 2476074,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "W Mexico (s Sinaloa to Durango, Guerrero and Oaxaca)"
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Tinamidae",
   "genus": "Nothoprocta",
   "species": "Nothoprocta taczanowskii",
+  "usageKey": 2477596,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of s-central Peru (Junín to Puno) Breeding regions are SA. Breeding subregions are sc Peru."
+  }
 }

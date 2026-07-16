@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Hylonympha",
   "species": "Hylonympha macrocerca",
+  "usageKey": 2476044,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "NE Venezuela (mountains of Paría Peninsula) Breeding regions are SA. Breeding subregions are ne Venezuela."
+  }
 }

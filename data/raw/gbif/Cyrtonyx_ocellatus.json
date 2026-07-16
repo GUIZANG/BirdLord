@@ -1,0 +1,16 @@
+{
+  "scientificName": "Cyrtonyx ocellatus (Gould, 1837)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Odontophoridae",
+  "genus": "Cyrtonyx",
+  "species": "Cyrtonyx ocellatus",
+  "usageKey": 2474263,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Oak-pine forests of s Mexico to n Nicaragua Breeding regions are MA. Breeding subregions are sw Mexico to Nicaragua."
+  }
+}

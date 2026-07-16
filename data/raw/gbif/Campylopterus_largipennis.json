@@ -1,0 +1,16 @@
+{
+  "scientificName": "Campylopterus largipennis (Boddaert, 1783)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Campylopterus",
+  "species": "Campylopterus largipennis",
+  "usageKey": 2476116,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Amazonia."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis squamatus",
+  "usageKey": 2473828,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Equatorial Africa from s-c Nigeria to s Ethiopia and Malawi Breeding regions are AF. Breeding subregions are se Nigeria to n, e DR Congo, Gabon and Congo Republic, e DR Congo to Uganda, s Kenya, Tanzania, n Malawi and c Ethiopia."
+  }
 }

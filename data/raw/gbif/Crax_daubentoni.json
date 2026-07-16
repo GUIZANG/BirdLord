@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Crax",
   "species": "Crax daubentoni",
+  "usageKey": 2482172,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Llanos of ne Colombia and adjacent n Venezuela Breeding regions are SA. Breeding subregions are ne Colombia and n Venezuela."
+  }
 }

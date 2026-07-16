@@ -1,0 +1,16 @@
+{
+  "scientificName": "Lewinia striata (Linnaeus, 1766)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus striatus",
+  "usageKey": 10956418,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are OR, AU. Breeding subregions are widespread."
+  }
+}

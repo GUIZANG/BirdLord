@@ -1,0 +1,16 @@
+{
+  "scientificName": "Coeligena wilsoni (Delattre & Bourcier, 1846)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Coeligena",
+  "species": "Coeligena wilsoni",
+  "usageKey": 2477042,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of sw Colombia and w Ecuador Breeding regions are SA. Breeding subregions are w Colombia to w Ecuador."
+  }
+}

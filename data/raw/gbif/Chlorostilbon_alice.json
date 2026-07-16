@@ -1,0 +1,16 @@
+{
+  "scientificName": "Chlorostilbon alice (Bourcier & Mulsant, 1848)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Chlorostilbon",
+  "species": "Chlorostilbon alice",
+  "usageKey": 2476101,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mts. of n Venezuela (Falcón to Lara, Sucre and n Monagas) Breeding regions are SA. Breeding subregions are n Venezuela."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Porzana porzana (Linnaeus, 1766)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Porzana",
+  "species": "Porzana porzana",
+  "usageKey": 2474621,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Palearctic; winters Mediterranean to s Africa and SE Asia COR; FLO*; PIC*; TER; SMG; SMR Breeding regions are PAL. Breeding subregions are w Europe to c Asia. Non breeding regions are AF, w OR."
+  }
+}

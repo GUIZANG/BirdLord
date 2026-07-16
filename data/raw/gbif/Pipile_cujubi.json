@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pipile",
   "species": "Pipile cujubi",
+  "usageKey": 2482294,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are nc Brazil and Amazonia."
+  }
 }

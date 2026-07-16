@@ -1,0 +1,16 @@
+{
+  "scientificName": "Balearica pavonina (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Gruidae",
+  "genus": "Balearica",
+  "species": "Balearica pavonina",
+  "usageKey": 5228232,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are ne, c, w."
+  }
+}

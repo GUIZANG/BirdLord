@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus cinnamomeus (Lesson, 1842)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus cinnamomeus",
+  "usageKey": 2477493,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA. Breeding subregions are wc Mexico to Costa Rica."
+  }
+}

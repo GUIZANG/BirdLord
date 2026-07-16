@@ -7,6 +7,10 @@
   "family": "Numididae",
   "genus": "Numida",
   "species": "Numida meleagris",
+  "usageKey": 2473341,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "SMG Breeding regions are AF. Breeding subregions are widespread."
+  }
 }

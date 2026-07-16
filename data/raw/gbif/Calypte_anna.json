@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Calypte",
   "species": "Calypte anna",
+  "usageKey": 2476674,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid sw British Columbia to nw Baja; winters to n Mexico Breeding regions are NA. Breeding subregions are sw Canada, w USA and nw Mexico."
+  }
 }

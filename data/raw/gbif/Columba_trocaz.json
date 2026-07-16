@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba trocaz Heineken, 1829",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba trocaz",
+  "usageKey": 2495406,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Laurel forests of Madeira Breeding regions are AF. Breeding subregions are Madeira (w Madeira group, nc Macaronesia, nw of n Africa)."
+  }
+}

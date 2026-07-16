@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Thaumastura",
   "species": "Thaumastura cora",
+  "usageKey": 2476857,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are nw Peru to n Chile."
+  }
 }

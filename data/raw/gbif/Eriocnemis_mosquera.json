@@ -1,0 +1,16 @@
+{
+  "scientificName": "Eriocnemis mosquera (Delattre & Bourcier, 1846)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Eriocnemis",
+  "species": "Eriocnemis mosquera",
+  "usageKey": 5228534,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "SW and Central Andes of Colombia to nw Ecuador Breeding regions are SA. Breeding subregions are w Colombia to nw Ecuador."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Numididae",
   "genus": "Agelastes",
   "species": "Agelastes niger",
+  "usageKey": 2473336,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "southeastern Nigeria to northern Angola and extreme northeastern Democratic Republic of the Congo Breeding regions are AF. Breeding subregions are se Nigeria to c DR Congo."
+  }
 }

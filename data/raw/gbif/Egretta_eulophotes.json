@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta eulophotes (Swinhoe, 1860)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta eulophotes",
+  "usageKey": 2480887,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Asia; winters to SE Asia, Philippines and Indonesia Breeding regions are PAL. Breeding subregions are coastal Russian Far East and Korean Pen. to e China. Non breeding regions are se OR : s to coastal Vietnam through Philippines and w, c Indonesia."
+  }
+}

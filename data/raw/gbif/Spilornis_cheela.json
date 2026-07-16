@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis cheela (Latham, 1790)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis cheela",
+  "usageKey": 2480433,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR. Breeding subregions are widespread."
+  }
+}

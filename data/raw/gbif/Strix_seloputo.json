@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix seloputo Horsfield, 1821",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix seloputo",
+  "usageKey": 2497492,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR. Breeding subregions are se Asia, ec Sumatra, Java and Palawan group (sw Philippines)."
+  }
+}

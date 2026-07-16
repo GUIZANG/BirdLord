@@ -1,0 +1,16 @@
+{
+  "scientificName": "Lyrurus mlokosiewiczi (Taczanowski, 1875)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Lyrurus",
+  "species": "Lyrurus mlokosiewiczi",
+  "usageKey": 2473680,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are montane far sw Russia e to ne Azerbaijan and s to ne Turkey, Armenia and far nw Iran."
+  }
+}

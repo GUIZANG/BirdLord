@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus exortis (Fraser, 1840)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus exortis",
+  "usageKey": 2476708,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of Colombia and e slope of Andes of nw Ecuador Breeding regions are SA. Breeding subregions are Colombia and nw Ecuador."
+  }
+}

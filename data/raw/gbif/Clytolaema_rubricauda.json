@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Clytolaema",
   "species": "Clytolaema rubricauda",
+  "usageKey": 2476730,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "SE Brazil (Goiás and Minas Gerais to Rio Grande do Sul)"
+  }
 }

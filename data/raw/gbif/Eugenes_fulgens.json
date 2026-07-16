@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eugenes",
   "species": "Eugenes fulgens",
+  "usageKey": 2476108,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mts. of s Arizona, New Mexico and Texas to ne Nicaragua Breeding regions are NA, MA. Breeding subregions are sw USA to Honduras and Nicaragua."
+  }
 }

@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Centrocercus",
   "species": "Centrocercus minimus",
+  "usageKey": 5959243,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are sw Colorado and e Utah."
+  }
 }

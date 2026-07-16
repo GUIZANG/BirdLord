@@ -7,6 +7,10 @@
   "family": "Apterygidae",
   "genus": "Apteryx",
   "species": "Apteryx haastii",
+  "usageKey": 2495139,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of South I. (New Zealand) Breeding regions are AU. Breeding subregions are montane n South I. (New Zealand)."
+  }
 }

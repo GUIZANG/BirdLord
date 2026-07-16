@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope dabbenei",
+  "usageKey": 2482219,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Humid Andes of se Bolivia to extreme nw Argentina Breeding regions are SA. Breeding subregions are se Bolivia and nw Argentina."
+  }
 }

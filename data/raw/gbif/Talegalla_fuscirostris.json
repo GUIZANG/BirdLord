@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Talegalla",
   "species": "Talegalla fuscirostris",
+  "usageKey": 2482162,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Aru Is. (sw of New Guinea) and s New Guinea."
+  }
 }

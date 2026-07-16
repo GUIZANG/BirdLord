@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Lagopus",
   "species": "Lagopus lagopus",
+  "usageKey": 2473421,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, PAL. Breeding subregions are n."
+  }
 }

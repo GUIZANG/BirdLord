@@ -1,0 +1,16 @@
+{
+  "scientificName": "Bostrychia bocagei (Chapin, 1923)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Threskiornithidae",
+  "genus": "Bostrychia",
+  "species": "Bostrychia bocagei",
+  "usageKey": 5789313,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are São Tomé (sc Gulf of Guinea is.)."
+  }
+}

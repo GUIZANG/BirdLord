@@ -1,0 +1,16 @@
+{
+  "scientificName": "Anthracothorax dominicus (Linnaeus, 1766)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Anthracothorax",
+  "species": "Anthracothorax dominicus",
+  "usageKey": 2476715,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are Hispaniola and nearby islands."
+  }
+}

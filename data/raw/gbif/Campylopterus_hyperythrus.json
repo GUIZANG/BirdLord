@@ -1,0 +1,16 @@
+{
+  "scientificName": "Campylopterus hyperythrus Cabanis, 1849",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Campylopterus",
+  "species": "Campylopterus hyperythrus",
+  "usageKey": 2476126,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tepuis of se Venezuela and adjacent nw Brazil Breeding regions are SA. Breeding subregions are tepuis."
+  }
+}

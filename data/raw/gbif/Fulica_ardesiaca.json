@@ -1,0 +1,16 @@
+{
+  "scientificName": "Fulica ardesiaca Tschudi, 1843",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Fulica",
+  "species": "Fulica ardesiaca",
+  "usageKey": 2474383,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of Ecuador to nw Argentina and n Chile Breeding regions are SA. Breeding subregions are Colombia to nw Argentina."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Cynanthus doubledayi (Bourcier, 1847)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Cynanthus",
+  "species": "Cynanthus doubledayi",
+  "usageKey": 5844296,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA. Breeding subregions are s Mexico."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Aramides mangle (Spix, 1825)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Aramides",
+  "species": "Aramides mangle",
+  "usageKey": 2474670,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are e Brazil."
+  }
+}

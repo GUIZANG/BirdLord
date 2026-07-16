@@ -7,6 +7,10 @@
   "family": "Apterygidae",
   "genus": "Apteryx",
   "species": "Apteryx rowi",
+  "usageKey": 2495141,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Okarito Forest (west coast of South Island, New Zealand) Breeding regions are AU. Breeding subregions are Okarito Forest (wc South I., New Zealand)."
+  }
 }

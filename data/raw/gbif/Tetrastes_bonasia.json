@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Tetrastes",
   "species": "Tetrastes bonasia",
+  "usageKey": 2473663,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are nw, nc, ne."
+  }
 }

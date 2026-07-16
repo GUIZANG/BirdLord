@@ -1,0 +1,16 @@
+{
+  "scientificName": "Fulica cornuta Bonaparte, 1853",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Fulica",
+  "species": "Fulica cornuta",
+  "usageKey": 2474389,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "High Andean lakes of sw Bolivia to n Chile and nw Argentina Breeding regions are SA. Breeding subregions are n Chile to nw Argentina."
+  }
+}

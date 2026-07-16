@@ -1,0 +1,16 @@
+{
+  "scientificName": "Nothoprocta pentlandii (G.R.Gray, 1867)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Nothoprocta",
+  "species": "Nothoprocta pentlandii",
+  "usageKey": 2477584,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Ecuador to c Argentina."
+  }
+}

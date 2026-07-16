@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Phaeochroa",
   "species": "Phaeochroa cuvierii",
+  "usageKey": 2476178,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are se Mexico to n Colombia."
+  }
 }

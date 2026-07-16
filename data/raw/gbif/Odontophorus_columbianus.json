@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Odontophorus",
   "species": "Odontophorus columbianus",
+  "usageKey": 5228057,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "W Venezuela (sw Táchira) and coastal cordillera e to Miranda Breeding regions are SA. Breeding subregions are nc Venezuela."
+  }
 }

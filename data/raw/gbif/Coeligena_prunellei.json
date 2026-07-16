@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Coeligena",
   "species": "Coeligena prunellei",
+  "usageKey": 2477039,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "W slope of Central Andes and Eastern Andes of Colombia Breeding regions are SA. Breeding subregions are nc Colombia."
+  }
 }

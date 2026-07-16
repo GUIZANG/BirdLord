@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallinula tenebrosa Gould, 1846",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallinula",
+  "species": "Gallinula tenebrosa",
+  "usageKey": 5228220,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Wallacea, New Guinea, e Australia, Tasmania, New Britain (se Bismarck Arch.) and New Caledonia."
+  }
+}

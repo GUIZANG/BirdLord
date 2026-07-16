@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba vitiensis Quoy & Gaimard, 1832",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba vitiensis",
+  "usageKey": 9300216,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are OR, AU, PO. Breeding subregions are Philippines to Samoa (c Polynesia)."
+  }
+}

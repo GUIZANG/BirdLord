@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Oxypogon",
   "species": "Oxypogon lindenii",
+  "usageKey": 7640581,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of nw Venezuela (Mérida and Trujillo) Breeding regions are SA. Breeding subregions are nw Venezuela."
+  }
 }

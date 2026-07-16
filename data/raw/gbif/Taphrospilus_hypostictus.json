@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Taphrospilus",
   "species": "Taphrospilus hypostictus",
+  "usageKey": 2476313,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "east slope of the Andes from Ecuador to southern Bolivia and northwestern Argentina Breeding regions are SA. Breeding subregions are Ecuador to Bolivia and sw Brazil."
+  }
 }

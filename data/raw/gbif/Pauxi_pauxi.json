@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pauxi",
   "species": "Pauxi pauxi",
+  "usageKey": 2482271,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Venezuela and Colombia."
+  }
 }

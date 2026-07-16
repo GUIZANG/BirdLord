@@ -1,0 +1,16 @@
+{
+  "scientificName": "Laterallus leucopyrrhus (Vieillot, 1819)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Laterallus",
+  "species": "Laterallus leucopyrrhus",
+  "usageKey": 2474598,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Marshes of se Brazil to Uruguay, Paraguay and n Argentina Breeding regions are SA. Breeding subregions are se."
+  }
+}

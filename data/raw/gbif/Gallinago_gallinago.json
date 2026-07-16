@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallinago gallinago (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Charadriiformes",
+  "family": "Scolopacidae",
+  "genus": "Gallinago",
+  "species": "Gallinago gallinago",
+  "usageKey": 2481819,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are widespread low Arctic to temperate wetlands of Palearctic: Iceland to British Is., Scandinavia, France and Azores (n Macaronesia, nw of n Africa) e through n Russia to c Chukotskiy Pen., Kamchatka, Sea of Okhotsk and Commander Is. (se Russia); in s to n Kazakhstan, e Kyrgyzstan, Tajikistan, and Afghanistan, Kashmir (nw Himalayas), n Mongolia and ne China. Non breeding regions are s Europe, AF, OR : temperate to tropical wetlands of Eastern Hemisphere mainly n of Equator: British Is. to s Europe, Macaronesia (nw of n Africa), n Africa, wc to ec Africa, Middle East, c, s se Asia, e Asia, Greater Sundas, Philippines, Taiwan, e China, Korean Pen. and c, s Japan."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Taphrolesbia",
   "species": "Taphrolesbia griseiventris",
+  "usageKey": 2476642,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of nw Peru (s Cajamarca to w Huánuco) Breeding regions are SA. Breeding subregions are nw Peru."
+  }
 }

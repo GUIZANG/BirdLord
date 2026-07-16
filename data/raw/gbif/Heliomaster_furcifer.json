@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliomaster furcifer (Shaw, 1812)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliomaster",
+  "species": "Heliomaster furcifer",
+  "usageKey": 2476998,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Bolivia to Paraguay, c and s Brazil, Uruguay and n Argentina Breeding regions are SA. Breeding subregions are Bolivia and sw Brazil to n Argentina, se Brazil and Uruguay."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Crax",
   "species": "Crax rubra",
+  "usageKey": 2482168,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Mexico to Peru."
+  }
 }

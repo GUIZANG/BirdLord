@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Microchera",
   "species": "Microchera albocoronata",
+  "usageKey": 5228586,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA. Breeding subregions are Honduras to Panama."
+  }
 }

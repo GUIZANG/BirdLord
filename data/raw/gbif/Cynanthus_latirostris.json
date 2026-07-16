@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Cynanthus",
   "species": "Cynanthus latirostris",
+  "usageKey": 5228542,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, MA. Breeding subregions are sw USA to c Mexico."
+  }
 }

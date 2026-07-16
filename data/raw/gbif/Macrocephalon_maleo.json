@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Macrocephalon",
   "species": "Macrocephalon maleo",
+  "usageKey": 2482154,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Sulawesi and Butung (=Buton, s of se Sulawesi)."
+  }
 }

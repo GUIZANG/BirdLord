@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amaurornis moluccanus (Wallace, 1865)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Amaurornis",
+  "species": "Amaurornis olivacea",
+  "usageKey": 7340225,
+  "matchType": "FUZZY",
+  "confidence": 96,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Sangihe (n of ne Sulawesi), Sula Is. (e of Sulawesi) and Moluccas to New Guinea and satellites, Australia and Solomon Is.."
+  }
+}

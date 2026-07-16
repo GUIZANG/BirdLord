@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix albitarsis (Bonaparte, 1850)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix albitarsis",
+  "usageKey": 2497536,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Venezuela to Bolivia."
+  }
+}

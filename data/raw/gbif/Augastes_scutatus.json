@@ -1,0 +1,16 @@
+{
+  "scientificName": "Augastes scutatus (Temminck, 1824)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Augastes",
+  "species": "Augastes scutatus",
+  "usageKey": 2476272,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are se Brazil."
+  }
+}

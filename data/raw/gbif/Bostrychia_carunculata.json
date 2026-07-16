@@ -1,0 +1,16 @@
+{
+  "scientificName": "Bostrychia carunculata (Ruppell, 1837)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Threskiornithidae",
+  "genus": "Bostrychia",
+  "species": "Bostrychia carunculata",
+  "usageKey": 5229200,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Highlands of Ethiopia Breeding regions are AF. Breeding subregions are montane Eritrea and Ethiopia."
+  }
+}

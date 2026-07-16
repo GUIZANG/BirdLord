@@ -1,0 +1,16 @@
+{
+  "scientificName": "Coeligena consita Wetmore, Phelps & WH Jr, 1952",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Coeligena",
+  "species": "Coeligena consita",
+  "usageKey": 10707191,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are Perijá Mts. (ne Colombia and w Venezuela)."
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta tricolor (Statius Muller, 1776)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta tricolor",
+  "usageKey": 2480881,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "PIC; SMG Breeding regions are NA, MA, SA. Breeding subregions are se USA to n SA."
+  }
+}

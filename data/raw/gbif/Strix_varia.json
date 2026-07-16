@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix varia Barton, 1799",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix varia",
+  "usageKey": 2497541,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are se Alaska and s Canada through se, sc USA."
+  }
+}

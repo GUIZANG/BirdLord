@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Chlorostilbon",
   "species": "Chlorostilbon russatus",
+  "usageKey": 2476065,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "northeastern Colombia (Sierra Nevada de Santa Marta) and the Serranía de Perijá (ColombiaVenezuela) Breeding regions are SA. Breeding subregions are ne Colombia and nw Venezuela."
+  }
 }

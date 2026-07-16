@@ -1,0 +1,16 @@
+{
+  "scientificName": "Fulica americana Gmelin, 1789",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Fulica",
+  "species": "Fulica americana",
+  "usageKey": 2474393,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "FLO; FAI*; PIC; GRA*; TER; SMG Breeding regions are NA, MA, SA. Breeding subregions are Alaska and Canada to Costa Rica, also n South America."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Rhynchortyx",
   "species": "Rhynchortyx cinctus",
+  "usageKey": 2474165,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are Honduras to Ecuador."
+  }
 }

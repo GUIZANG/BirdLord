@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta vinaceigula (Sharpe, 1895)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta vinaceigula",
+  "usageKey": 2480900,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Swamps and reedbeds of s-central Africa Breeding regions are AF. Breeding subregions are Zambia to ne Namibia, n Botswana and w Zimbabwe."
+  }
+}

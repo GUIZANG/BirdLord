@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Pipile",
   "species": "Pipile pipile",
+  "usageKey": 2482300,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of Trinidad (seriously endangered) Breeding regions are SA. Breeding subregions are Trinidad."
+  }
 }

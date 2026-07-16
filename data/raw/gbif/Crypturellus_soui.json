@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus soui (Hermann, 1783)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus soui",
+  "usageKey": 2477507,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are MA, SA. Breeding subregions are s Mexico to e Brazil."
+  }
+}

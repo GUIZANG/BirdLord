@@ -1,0 +1,16 @@
+{
+  "scientificName": "Amazilia decora (Salvin, 1891)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Polyerata",
+  "species": "Polyerata decora",
+  "usageKey": 2476471,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "Pacific slope of sw Costa Rica and extreme w Panama"
+  }
+}

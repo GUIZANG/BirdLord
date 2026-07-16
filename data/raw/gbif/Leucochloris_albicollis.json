@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Leucochloris",
   "species": "Leucochloris albicollis",
+  "usageKey": 2476291,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Bolivia to e Paraguay, n Argentina and se Brazil Breeding regions are SA. Breeding subregions are s Brazil, e Paraguay, ne Argentina and Uruguay."
+  }
 }

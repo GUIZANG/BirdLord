@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Eriocnemis",
   "species": "Eriocnemis cupreoventris",
+  "usageKey": 5228537,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "E Andes of Colombia and nw Venezuela (Mérida) Breeding regions are SA. Breeding subregions are Colombia and Venezuela."
+  }
 }

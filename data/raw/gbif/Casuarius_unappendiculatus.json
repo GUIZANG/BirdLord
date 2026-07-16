@@ -1,0 +1,16 @@
+{
+  "scientificName": "Casuarius unappendiculatus Blyth, 1860",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Casuariiformes",
+  "family": "Casuariidae",
+  "genus": "Casuarius",
+  "species": "Casuarius unappendiculatus",
+  "usageKey": 5231785,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Lowlands of New Guinea, Yapen I. and w Papuan islands Breeding regions are AU. Breeding subregions are Salawati (Raja Ampat Is., nw of New Guinea), Yapen (Geelvink Bay is., nw New Guinea) and New Guinea."
+  }
+}

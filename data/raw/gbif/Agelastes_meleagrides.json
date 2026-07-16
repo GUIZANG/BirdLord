@@ -7,6 +7,10 @@
   "family": "Numididae",
   "genus": "Agelastes",
   "species": "Agelastes meleagrides",
+  "usageKey": 2473337,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "SE Sierra Leone to Ivory Coast and w Ghana Breeding regions are AF. Breeding subregions are Sierra Leone to Ghana."
+  }
 }

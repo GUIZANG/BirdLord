@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba hodgsonii Vigors, 1832",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba hodgsonii",
+  "usageKey": 5231835,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Montane forests of Kashmir to India, w-c China and Myanmar Breeding regions are OR. Breeding subregions are Himalayas to Myanmar."
+  }
+}

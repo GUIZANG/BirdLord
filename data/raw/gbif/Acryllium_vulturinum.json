@@ -7,6 +7,10 @@
   "family": "Numididae",
   "genus": "Acryllium",
   "species": "Acryllium vulturinum",
+  "usageKey": 2473339,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Arid acacia scrub of s Ethiopia and Somalia to ne Tanzania Breeding regions are AF. Breeding subregions are Ethiopia and Somalia to Tanzania."
+  }
 }

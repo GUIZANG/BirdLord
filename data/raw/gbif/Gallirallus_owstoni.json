@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallirallus owstoni (Rothschild, 1895)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallirallus",
+  "species": "Gallirallus owstoni",
+  "usageKey": 2474548,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Forests of Guam (s Mariana Islands). On verge of extinction"
+  }
+}

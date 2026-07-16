@@ -1,0 +1,16 @@
+{
+  "scientificName": "Tetrastes sewerzowi Przewalski, 1876",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Tetrastes",
+  "species": "Tetrastes sewerzowi",
+  "usageKey": 2473659,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Mts. of w China (Gansu to e Tibet, nw Yunnan and n Sichuan) Breeding regions are PAL. Breeding subregions are c China."
+  }
+}

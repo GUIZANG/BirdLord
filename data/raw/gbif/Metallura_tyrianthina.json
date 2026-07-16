@@ -1,0 +1,16 @@
+{
+  "scientificName": "Metallura tyrianthina (Loddiges, 1832)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Metallura",
+  "species": "Metallura tyrianthina",
+  "usageKey": 2476860,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are n Venezuela to n Bolivia."
+  }
+}

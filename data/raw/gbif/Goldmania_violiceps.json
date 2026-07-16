@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Goldmania",
   "species": "Goldmania violiceps",
+  "usageKey": 5228540,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Highlands of e Panama and extreme nw Colombia Breeding regions are MA, SA. Breeding subregions are e Panama and nw Colombia."
+  }
 }

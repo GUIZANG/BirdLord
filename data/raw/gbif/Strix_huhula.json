@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix huhula Daudin, 1800",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix huhula",
+  "usageKey": 4843089,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are widespread."
+  }
+}

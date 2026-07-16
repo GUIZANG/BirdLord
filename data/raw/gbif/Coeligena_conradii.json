@@ -1,0 +1,16 @@
+{
+  "scientificName": "Coeligena conradii (Bourcier, 1847)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Coeligena",
+  "species": "Coeligena torquata",
+  "usageKey": 11019027,
+  "matchType": "EXACT",
+  "confidence": 98,
+  "sections": {
+    "distribution": "Breeding regions are SA. Breeding subregions are ne Colombia and nw Venezuela (Trujillo to n Táchira)."
+  }
+}

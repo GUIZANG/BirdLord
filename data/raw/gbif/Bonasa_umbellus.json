@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Bonasa",
   "species": "Bonasa umbellus",
+  "usageKey": 2473702,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA. Breeding subregions are Alaska, Canada and n USA."
+  }
 }

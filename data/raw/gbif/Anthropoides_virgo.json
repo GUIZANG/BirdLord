@@ -1,0 +1,16 @@
+{
+  "scientificName": "Anthropoides virgo (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Gruidae",
+  "genus": "Anthropoides",
+  "species": "Anthropoides virgo",
+  "usageKey": 2474936,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Palearctic; winters in ne Africa and s Asia"
+  }
+}

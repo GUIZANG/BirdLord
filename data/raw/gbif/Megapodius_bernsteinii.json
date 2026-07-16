@@ -7,6 +7,10 @@
   "family": "Megapodiidae",
   "genus": "Megapodius",
   "species": "Megapodius bernsteinii",
+  "usageKey": 2482142,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Lowlands of Banggai and Sula islands (off Sulawesi) Breeding regions are AU. Breeding subregions are Banggai and Sula Is. (e of Sulawesi)."
+  }
 }

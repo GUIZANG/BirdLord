@@ -1,0 +1,16 @@
+{
+  "scientificName": "Dromaius novaehollandiae (Latham, 1790)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Casuariiformes",
+  "family": "Dromaiidae",
+  "genus": "Dromaius",
+  "species": "Dromaius novaehollandiae",
+  "usageKey": 2495134,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Australia."
+  }
+}

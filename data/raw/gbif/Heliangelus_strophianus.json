@@ -1,0 +1,16 @@
+{
+  "scientificName": "Heliangelus strophianus (Gould, 1846)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Apodiformes",
+  "family": "Trochilidae",
+  "genus": "Heliangelus",
+  "species": "Heliangelus strophianus",
+  "usageKey": 2476710,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of sw Colombia (Nariño) and nw Ecuador Breeding regions are SA. Breeding subregions are sw Colombia and nw Ecuador."
+  }
+}

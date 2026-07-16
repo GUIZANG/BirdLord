@@ -1,0 +1,16 @@
+{
+  "scientificName": "Bostrychia olivacea (Du Bus de Gisignies, 1838)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Threskiornithidae",
+  "genus": "Bostrychia",
+  "species": "Bostrychia olivacea",
+  "usageKey": 5229202,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AF. Breeding subregions are w, c, e."
+  }
+}

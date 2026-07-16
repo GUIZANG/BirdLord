@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Tilmatura",
   "species": "Tilmatura dupontii",
+  "usageKey": 2476767,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Oak-pine highlands of w Mexico to n Nicaragua Breeding regions are MA. Breeding subregions are c Mexico to Nicaragua."
+  }
 }

@@ -1,0 +1,16 @@
+{
+  "scientificName": "Gallinula pacifica (Hartlaub & Finsch, 1871)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Gallinula",
+  "species": "Gallinula pacifica",
+  "usageKey": 5228215,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PO. Breeding subregions are Savaii (w Samoa, c Polynesia)."
+  }
+}

@@ -7,6 +7,10 @@
   "family": "Cracidae",
   "genus": "Penelope",
   "species": "Penelope barbata",
+  "usageKey": 2482218,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Andes of southern Ecuador (but not on the east slope) and in the western Andes of northwestern Peru Breeding regions are SA. Breeding subregions are s Ecuador and nw Peru."
+  }
 }

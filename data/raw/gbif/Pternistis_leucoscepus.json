@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Pternistis",
   "species": "Pternistis leucoscepus",
+  "usageKey": 2473849,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Eritrea, Ethiopia, Djibouti, Somalia, southeastern South Sudan, northeastern Uganda, Kenya, and north central Tanzania Breeding regions are AF. Breeding subregions are Eritrea and e South Sudan to Somalia, Kenya and ne Tanzania."
+  }
 }

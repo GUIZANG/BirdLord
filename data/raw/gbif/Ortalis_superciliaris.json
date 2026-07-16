@@ -1,0 +1,16 @@
+{
+  "scientificName": "Ortalis superciliaris G.R.Gray, 1867",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Cracidae",
+  "genus": "Ortalis",
+  "species": "Ortalis superciliaris",
+  "usageKey": 5229442,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "NE Brazil south of the Amazon (Pará to Piauí and n Goiás) Breeding regions are SA. Breeding subregions are ne Brazil."
+  }
+}

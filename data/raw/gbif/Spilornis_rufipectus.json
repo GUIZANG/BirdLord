@@ -1,0 +1,16 @@
+{
+  "scientificName": "Spilornis rufipectus Gould, 1858",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Accipitriformes",
+  "family": "Accipitridae",
+  "genus": "Spilornis",
+  "species": "Spilornis rufipectus",
+  "usageKey": 2480431,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are AU. Breeding subregions are Sulawesi."
+  }
+}

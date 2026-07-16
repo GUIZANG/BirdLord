@@ -1,0 +1,16 @@
+{
+  "scientificName": "Lyrurus tetrix (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Galliformes",
+  "family": "Phasianidae",
+  "genus": "Lyrurus",
+  "species": "Lyrurus tetrix",
+  "usageKey": 2473682,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are n."
+  }
+}

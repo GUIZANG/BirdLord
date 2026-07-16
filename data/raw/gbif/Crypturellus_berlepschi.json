@@ -1,0 +1,16 @@
+{
+  "scientificName": "Crypturellus berlepschi (Rothschild, 1897)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Tinamiformes",
+  "family": "Tinamidae",
+  "genus": "Crypturellus",
+  "species": "Crypturellus berlepschi",
+  "usageKey": 2477528,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tropical forests of nw Colombia to nw Ecuador Breeding regions are SA. Breeding subregions are w Colombia and nw Ecuador."
+  }
+}

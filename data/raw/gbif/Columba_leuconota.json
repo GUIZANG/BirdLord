@@ -1,0 +1,16 @@
+{
+  "scientificName": "Columba leuconota Vigors, 1831",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Columbiformes",
+  "family": "Columbidae",
+  "genus": "Columba",
+  "species": "Columba leuconota",
+  "usageKey": 5231842,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are PAL. Breeding subregions are sc, se."
+  }
+}

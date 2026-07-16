@@ -1,0 +1,16 @@
+{
+  "scientificName": "Porzana carolina (Linnaeus, 1758)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Gruiformes",
+  "family": "Rallidae",
+  "genus": "Porzana",
+  "species": "Porzana carolina",
+  "usageKey": 2474639,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "S Alaska to n Baja and s US; winters to W Indies and n S Am. FLO*; SJG; SMR Breeding regions are NA. Breeding subregions are widespread. Non breeding regions are s USA to n, nw SA."
+  }
+}

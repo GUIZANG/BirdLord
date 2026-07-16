@@ -1,0 +1,16 @@
+{
+  "scientificName": "Strix nebulosa J.R.Forster, 1772",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Strigiformes",
+  "family": "Strigidae",
+  "genus": "Strix",
+  "species": "Strix nebulosa",
+  "usageKey": 2497522,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, PAL. Breeding subregions are n."
+  }
+}

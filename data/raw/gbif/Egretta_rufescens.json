@@ -1,0 +1,16 @@
+{
+  "scientificName": "Egretta rufescens (Gmelin, 1789)",
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Pelecaniformes",
+  "family": "Ardeidae",
+  "genus": "Egretta",
+  "species": "Egretta rufescens",
+  "usageKey": 2480888,
+  "matchType": "EXACT",
+  "confidence": 99,
+  "sections": {
+    "distribution": "Breeding regions are NA, MA. Breeding subregions are s USA and Caribbean."
+  }
+}

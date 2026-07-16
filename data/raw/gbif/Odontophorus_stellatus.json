@@ -7,6 +7,10 @@
   "family": "Odontophoridae",
   "genus": "Odontophorus",
   "species": "Odontophorus stellatus",
+  "usageKey": 5228043,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Tropical forests of w Amazon basin Breeding regions are SA. Breeding subregions are w Amazonia."
+  }
 }

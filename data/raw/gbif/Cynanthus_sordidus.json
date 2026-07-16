@@ -7,6 +7,10 @@
   "family": "Trochilidae",
   "genus": "Phaeoptila",
   "species": "Phaeoptila sordida",
+  "usageKey": 5228549,
   "matchType": "EXACT",
-  "confidence": 98
+  "confidence": 98,
+  "sections": {
+    "distribution": "Mountains of central Mexico (Michoacán to Oaxaca)"
+  }
 }

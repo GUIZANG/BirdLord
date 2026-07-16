@@ -7,6 +7,10 @@
   "family": "Phasianidae",
   "genus": "Centrocercus",
   "species": "Centrocercus urophasianus",
+  "usageKey": 5959240,
   "matchType": "EXACT",
-  "confidence": 99
+  "confidence": 99,
+  "sections": {
+    "distribution": "Prairies and sage grasslands of w Canada to sw US Breeding regions are NA. Breeding subregions are sc Canada to wc USA."
+  }
 }
