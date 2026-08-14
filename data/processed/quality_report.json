@@ -1,0 +1,4261 @@
+{
+  "record_count": 453,
+  "coverage": {
+    "description": {
+      "count": 453,
+      "percent": 100.0
+    },
+    "habitat": {
+      "count": 252,
+      "percent": 55.6
+    },
+    "behavior": {
+      "count": 48,
+      "percent": 10.6
+    },
+    "diet": {
+      "count": 8,
+      "percent": 1.8
+    },
+    "distribution": {
+      "count": 421,
+      "percent": 92.9
+    },
+    "conservation": {
+      "count": 53,
+      "percent": 11.7
+    },
+    "taxonomy.family": {
+      "count": 452,
+      "percent": 99.8
+    },
+    "taxonomy.order": {
+      "count": 452,
+      "percent": 99.8
+    },
+    "image": {
+      "count": 453,
+      "percent": 100.0
+    }
+  },
+  "provenance": {
+    "missing_count": 0,
+    "invalid_count": 0,
+    "method_counts": {
+      "direct_source": 2636,
+      "keyword_extraction": 366,
+      "source_summary": 44
+    }
+  },
+  "review_required_count": 336,
+  "warning_counts": {
+    "duplicate_text:behavior:conservation": 4,
+    "duplicate_text:distribution:conservation": 1,
+    "duplicate_text:habitat:behavior": 8,
+    "duplicate_text:habitat:conservation": 5,
+    "keyword_extracted:behavior": 48,
+    "keyword_extracted:conservation": 52,
+    "keyword_extracted:diet": 8,
+    "keyword_extracted:distribution": 6,
+    "keyword_extracted:habitat": 252,
+    "short_description": 46,
+    "truncated_description": 63
+  },
+  "review_queue": [
+    {
+      "name": "Ocellated Turkey",
+      "scientific_name": "Meleagris ocellata",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chestnut-bellied Guan",
+      "scientific_name": "Penelope ochrogaster",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Wild Turkey",
+      "scientific_name": "Meleagris gallopavo",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Udzungwa Forest Partridge",
+      "scientific_name": "Xenoperdix udzungwensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Spot-winged Wood Quail",
+      "scientific_name": "Odontophorus capueira",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Band-tailed Guan",
+      "scientific_name": "Penelope argyrotis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Great Spotted Kiwi",
+      "scientific_name": "Apteryx haastii",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Elegant Crested Tinamou",
+      "scientific_name": "Eudromia elegans",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Helmeted Curassow",
+      "scientific_name": "Pauxi pauxi",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Patagona gigas",
+      "scientific_name": "Patagona gigas",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Aphantochroa cirrochloris",
+      "scientific_name": "Aphantochroa cirrochloris",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Banded Quail",
+      "scientific_name": "Philortyx fasciatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Oreonympha nobilis",
+      "scientific_name": "Oreonympha nobilis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rowi",
+      "scientific_name": "Apteryx rowi",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Ruffed Grouse",
+      "scientific_name": "Bonasa umbellus",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis nigrivestis",
+      "scientific_name": "Eriocnemis nigrivestis",
+      "warnings": [
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:behavior:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet"
+      ]
+    },
+    {
+      "name": "Taphrolesbia griseiventris",
+      "scientific_name": "Taphrolesbia griseiventris",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Black Guan",
+      "scientific_name": "Chamaepetes unicolor",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis glaucopoides",
+      "scientific_name": "Eriocnemis glaucopoides",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis aline",
+      "scientific_name": "Eriocnemis aline",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis derbyi",
+      "scientific_name": "Eriocnemis derbyi",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Eriocnemis cupreoventris",
+      "scientific_name": "Eriocnemis cupreoventris",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Polytmus milleri",
+      "scientific_name": "Polytmus milleri",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Polytmus theresiae",
+      "scientific_name": "Polytmus theresiae",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Polytmus guainumbi",
+      "scientific_name": "Polytmus guainumbi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Mellisuga minima",
+      "scientific_name": "Mellisuga minima",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis luciani",
+      "scientific_name": "Eriocnemis luciani",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eriocnemis godini",
+      "scientific_name": "Eriocnemis godini",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Dark-backed Wood Quail",
+      "scientific_name": "Odontophorus melanonotus",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Mountain Quail",
+      "scientific_name": "Oreortyx pictus",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Pterophanes cyanopterus",
+      "scientific_name": "Pterophanes cyanopterus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Western Capercaillie",
+      "scientific_name": "Tetrao urogallus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Heliangelus strophianus",
+      "scientific_name": "Heliangelus strophianus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Florisuga fusca",
+      "scientific_name": "Florisuga fusca",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Goldmania violiceps",
+      "scientific_name": "Goldmania violiceps",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eulidia yarrellii",
+      "scientific_name": "Eulidia yarrellii",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:behavior:conservation"
+      ],
+      "missing_fields": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Doryfera johannae",
+      "scientific_name": "Doryfera johannae",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Moluccan Scrubfowl",
+      "scientific_name": "Eulipoa wallacei",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Clytolaema rubricauda",
+      "scientific_name": "Clytolaema rubricauda",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chrysuronia oenone",
+      "scientific_name": "Chrysuronia oenone",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Bearded Guan",
+      "scientific_name": "Penelope barbata",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Marail Guan",
+      "scientific_name": "Penelope marail",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rusty-margined Guan",
+      "scientific_name": "Penelope superciliaris",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Dusky-legged Guan",
+      "scientific_name": "Penelope obscura",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-knobbed Curassow",
+      "scientific_name": "Crax blumenbachii",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Baudo Guan",
+      "scientific_name": "Penelope ortoni",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Penelope bridgesi",
+      "scientific_name": "Penelope bridgesi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Quebracho Crested Tinamou",
+      "scientific_name": "Eudromia formosa",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Leucochloris albicollis",
+      "scientific_name": "Leucochloris albicollis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Sternoclyta cyanopectus",
+      "scientific_name": "Sternoclyta cyanopectus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Anopetia gounellei",
+      "scientific_name": "Anopetia gounellei",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Great Curassow",
+      "scientific_name": "Crax rubra",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Gorgeted Wood Quail",
+      "scientific_name": "Odontophorus strophium",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-fronted Wood Quail",
+      "scientific_name": "Odontophorus atrifrons",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "white-crested guan",
+      "scientific_name": "Penelope pileata",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Black Grouse",
+      "scientific_name": "Lyrurus tetrix",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-faced Guan",
+      "scientific_name": "Penelope dabbenei",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Androdon aequatorialis",
+      "scientific_name": "Androdon aequatorialis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Trinidad Piping Guan",
+      "scientific_name": "Pipile pipile",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Vulturine Guineafowl",
+      "scientific_name": "Acryllium vulturinum",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Adelomyia melanogenys",
+      "scientific_name": "Adelomyia melanogenys",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Orthorhyncus cristatus",
+      "scientific_name": "Orthorhyncus cristatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chilean Tinamou",
+      "scientific_name": "Nothoprocta perdicaria",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Penelope purpurascens",
+      "scientific_name": "Penelope purpurascens",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena coeligena",
+      "scientific_name": "Coeligena coeligena",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon alice",
+      "scientific_name": "Chlorostilbon alice",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon canivetii",
+      "scientific_name": "Chlorostilbon canivetii",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Lepidopyga lilliae",
+      "scientific_name": "Lepidopyga lilliae",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Malleefowl",
+      "scientific_name": "Leipoa ocellata",
+      "warnings": [
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Coeligena wilsoni",
+      "scientific_name": "Coeligena wilsoni",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus micraster",
+      "scientific_name": "Heliangelus micraster",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Stripe-faced Wood Quail",
+      "scientific_name": "Odontophorus balliviani",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Marbled Wood Quail",
+      "scientific_name": "Odontophorus gujanensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Grey Francolin",
+      "scientific_name": "Francolinus pondicerianus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black Francolin",
+      "scientific_name": "Francolinus francolinus",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Australian Brushturkey",
+      "scientific_name": "Alectura lathami",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Spix's Guan",
+      "scientific_name": "Penelope jacquacu",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Maleo",
+      "scientific_name": "Macrocephalon maleo",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorestes notata",
+      "scientific_name": "Chlorestes notata",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliactin bilophus",
+      "scientific_name": "Heliactin bilophus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon maugaeus",
+      "scientific_name": "Chlorostilbon maugaeus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black Curassow",
+      "scientific_name": "Crax alector",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Wattled Curassow",
+      "scientific_name": "Crax globulosa",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eugenes fulgens",
+      "scientific_name": "Eugenes fulgens",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Silver Pheasant",
+      "scientific_name": "Lophura nycthemera",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Schistes geoffroyi",
+      "scientific_name": "Schistes geoffroyi",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Myrmia micrura",
+      "scientific_name": "Myrmia micrura",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Cynanthus sordidus",
+      "scientific_name": "Cynanthus sordidus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Vietnamese Pheasant",
+      "scientific_name": "Lophura hatinhensis",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-browed Guan",
+      "scientific_name": "Penelope jacucaca",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Coeligena torquata",
+      "scientific_name": "Coeligena torquata",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Juliamyia julie",
+      "scientific_name": "Juliamyia julie",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-fronted Piping Guan",
+      "scientific_name": "Pipile jacutinga",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-eared Wood Quail",
+      "scientific_name": "Odontophorus melanotis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Brushland Tinamou",
+      "scientific_name": "Nothoprocta cinerascens",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena prunellei",
+      "scientific_name": "Coeligena prunellei",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Scaly Francolin",
+      "scientific_name": "Pternistis squamatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon ricordii",
+      "scientific_name": "Chlorostilbon ricordii",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-breasted Wood Quail",
+      "scientific_name": "Odontophorus speciosus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Lepidopyga goudoti",
+      "scientific_name": "Lepidopyga goudoti",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Discosura langsdorffi",
+      "scientific_name": "Discosura langsdorffi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calliphlox bryantae",
+      "scientific_name": "Calliphlox bryantae",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calliphlox mitchellii",
+      "scientific_name": "Calliphlox mitchellii",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Painted Francolin",
+      "scientific_name": "Francolinus pictus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Bare-faced Curassow",
+      "scientific_name": "Crax fasciolata",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Lepidopyga coeruleogularis",
+      "scientific_name": "Lepidopyga coeruleogularis",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Curve-billed Tinamou",
+      "scientific_name": "Nothoprocta curvirostris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Yellow-knobbed Curassow",
+      "scientific_name": "Crax daubentoni",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Discosura letitiae",
+      "scientific_name": "Discosura letitiae",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Pipile grayi",
+      "scientific_name": "Pipile grayi",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Ramphodon naevius",
+      "scientific_name": "Ramphodon naevius",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Singing Quail",
+      "scientific_name": "Dactylortyx thoracicus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-bearded helmetcrest",
+      "scientific_name": "Oxypogon lindenii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Cynanthus lawrencei",
+      "scientific_name": "Cynanthus lawrencei",
+      "warnings": [
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "horned curassow",
+      "scientific_name": "Pauxi unicornis",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chrysuronia brevirostris",
+      "scientific_name": "Chrysuronia brevirostris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Tilmatura dupontii",
+      "scientific_name": "Tilmatura dupontii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Archilochus alexandri",
+      "scientific_name": "Archilochus alexandri",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eupetomena macroura",
+      "scientific_name": "Eupetomena macroura",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Microstilbon burmeisteri",
+      "scientific_name": "Microstilbon burmeisteri",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chaco Chachalaca",
+      "scientific_name": "Ortalis canicollis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus mavors",
+      "scientific_name": "Heliangelus mavors",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus regalis",
+      "scientific_name": "Heliangelus regalis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Rufous-vented Chachalaca",
+      "scientific_name": "Ortalis ruficauda",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Lafresnaya lafresnayi",
+      "scientific_name": "Lafresnaya lafresnayi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Atthis ellioti",
+      "scientific_name": "Atthis ellioti",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena orina",
+      "scientific_name": "Coeligena orina",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-headed Chachalaca",
+      "scientific_name": "Ortalis erythroptera",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Chestnut Wood Quail",
+      "scientific_name": "Odontophorus hyperythrus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Hartlaub's Spurfowl",
+      "scientific_name": "Francolinus hartlaubi",
+      "warnings": [
+        "keyword_extracted:distribution"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Starred Wood Quail",
+      "scientific_name": "Odontophorus stellatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Ornate Tinamou",
+      "scientific_name": "Nothoprocta ornata",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Common Coot",
+      "scientific_name": "Fulica atra",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-billed Brush-turkey",
+      "scientific_name": "Talegalla fuscirostris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Venezuelan Wood Quail",
+      "scientific_name": "Odontophorus columbianus",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Urochroa bougueri",
+      "scientific_name": "Urochroa bougueri",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calypte costae",
+      "scientific_name": "Calypte costae",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calliphlox amethystina",
+      "scientific_name": "Calliphlox amethystina",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Weka",
+      "scientific_name": "Gallirallus australis",
+      "warnings": [
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Oxypogon guerinii",
+      "scientific_name": "Oxypogon guerinii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Cyanophaia bicolor",
+      "scientific_name": "Cyanophaia bicolor",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-throated Piping Guan",
+      "scientific_name": "Pipile cujubi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon poortmani",
+      "scientific_name": "Chlorostilbon poortmani",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Atthis heloisa",
+      "scientific_name": "Atthis heloisa",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Stone Partridge",
+      "scientific_name": "Ptilopachus petrosus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Collared Brush-turkey",
+      "scientific_name": "Talegalla jobiensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Grey-headed Chachalaca",
+      "scientific_name": "Ortalis cinereiceps",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-bellied Chachalaca",
+      "scientific_name": "Ortalis leucogastra",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Taczanowski's Tinamou",
+      "scientific_name": "Nothoprocta taczanowskii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Topaza pyra",
+      "scientific_name": "Topaza pyra",
+      "warnings": [
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-breasted Wood Quail",
+      "scientific_name": "Odontophorus leucolaemus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Wattled Brushturkey",
+      "scientific_name": "Aepypodius arfakianus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Buff-browed Chachalaca",
+      "scientific_name": "Ortalis superciliaris",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Colombian Chachalaca",
+      "scientific_name": "Ortalis columbiana",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Plain Chachalaca",
+      "scientific_name": "Ortalis vetula",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Archilochus colubris",
+      "scientific_name": "Archilochus colubris",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calayan Rail",
+      "scientific_name": "Gallirallus calayanensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Gallirallus okinawae",
+      "scientific_name": "Gallirallus okinawae",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:distribution"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Roviana Rail",
+      "scientific_name": "Gallirallus rovianae",
+      "warnings": [
+        "keyword_extracted:distribution"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calliphlox evelynae",
+      "scientific_name": "Calliphlox evelynae",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus clarisse",
+      "scientific_name": "Heliangelus clarisse",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Lord Howe Woodhen",
+      "scientific_name": "Gallirallus sylvestris",
+      "warnings": [
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Coeligena lutetiae",
+      "scientific_name": "Coeligena lutetiae",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus exortis",
+      "scientific_name": "Heliangelus exortis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliangelus viola",
+      "scientific_name": "Heliangelus viola",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Gunnison Grouse",
+      "scientific_name": "Centrocercus minimus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon russatus",
+      "scientific_name": "Chlorostilbon russatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "West Mexican Chachalaca",
+      "scientific_name": "Ortalis poliocephala",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Speckled Chachalaca",
+      "scientific_name": "Ortalis guttata",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Laysan Rail",
+      "scientific_name": "Porzana palmeri",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:distribution",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Anthropoides virgo",
+      "scientific_name": "Anthropoides virgo",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena iris",
+      "scientific_name": "Coeligena iris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena phalerata",
+      "scientific_name": "Coeligena phalerata",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena violifer",
+      "scientific_name": "Coeligena violifer",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Augastes lumachella",
+      "scientific_name": "Augastes lumachella",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Gallirallus philippensis",
+      "scientific_name": "Gallirallus philippensis",
+      "warnings": [
+        "keyword_extracted:distribution"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Guam Rail",
+      "scientific_name": "Gallirallus owstoni",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon mellisugus",
+      "scientific_name": "Chlorostilbon mellisugus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Buffy helmetcrest",
+      "scientific_name": "Oxypogon stuebelii",
+      "warnings": [
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Chestnut-naped Francolin",
+      "scientific_name": "Pternistis castaneicollis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Yellow-necked Spurfowl",
+      "scientific_name": "Pternistis leucoscepus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon auriceps",
+      "scientific_name": "Chlorostilbon auriceps",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon melanorhynchus",
+      "scientific_name": "Chlorostilbon melanorhynchus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Sharpe's Rail",
+      "scientific_name": "Gallirallus sharpei",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "tawny owl",
+      "scientific_name": "Strix aluco",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-banded Owl",
+      "scientific_name": "Strix huhula",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena inca",
+      "scientific_name": "Coeligena inca",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heuglin's Francolin",
+      "scientific_name": "Pternistis icterorhynchus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Hildebrandt's Francolin",
+      "scientific_name": "Pternistis hildebrandti",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chlorostilbon forficatus",
+      "scientific_name": "Chlorostilbon forficatus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Dendroperdix sephaena",
+      "scientific_name": "Dendroperdix sephaena",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Schistes albogularis",
+      "scientific_name": "Schistes albogularis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "hook-billed hermit",
+      "scientific_name": "Glaucis dohrnii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Chlorostilbon stenurus",
+      "scientific_name": "Chlorostilbon stenurus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Natal Spurfowl",
+      "scientific_name": "Pternistis natalensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena consita",
+      "scientific_name": "Coeligena consita",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Urochroa leucura",
+      "scientific_name": "Urochroa leucura",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena conradii",
+      "scientific_name": "Coeligena conradii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Grey Crowned Crane",
+      "scientific_name": "Balearica regulorum",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena helianthea",
+      "scientific_name": "Coeligena helianthea",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Jackson's Francolin",
+      "scientific_name": "Pternistis jacksoni",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-billed Spurfowl",
+      "scientific_name": "Pternistis adspersus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Clapperton's Francolin",
+      "scientific_name": "Pternistis clappertoni",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "East Brazilian Chachalaca",
+      "scientific_name": "Ortalis araucuan",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Scaled Chachalaca",
+      "scientific_name": "Ortalis squamata",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Tongatapu Rail",
+      "scientific_name": "Gallirallus hypoleucus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Little Chachalaca",
+      "scientific_name": "Ortalis motmot",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Chestnut-winged Chachalaca",
+      "scientific_name": "Ortalis garrula",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eupherusa cyanophrys",
+      "scientific_name": "Eupherusa cyanophrys",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Metallura iracunda",
+      "scientific_name": "Metallura iracunda",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Chalybura urochrysia",
+      "scientific_name": "Chalybura urochrysia",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calothorax pulcher",
+      "scientific_name": "Calothorax pulcher",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Calliphlox lyrura",
+      "scientific_name": "Calliphlox lyrura",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Coeligena eos",
+      "scientific_name": "Coeligena eos",
+      "warnings": [
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Francolinus swainsonii",
+      "scientific_name": "Francolinus swainsonii",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black-billed Capercaillie",
+      "scientific_name": "Tetrao urogalloides",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Slaty-breasted Rail",
+      "scientific_name": "Lewinia striata",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-tailed Ptarmigan",
+      "scientific_name": "Lagopus leucura",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Mottled Owl",
+      "scientific_name": "Strix virgata",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Northern Bobwhite",
+      "scientific_name": "Colinus virginianus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Willow Grouse",
+      "scientific_name": "Lagopus lagopus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Ural Owl",
+      "scientific_name": "Strix uralensis",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "São Tomé Ibis",
+      "scientific_name": "Bostrychia bocagei",
+      "warnings": [
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:behavior:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet"
+      ]
+    },
+    {
+      "name": "Hadada Ibis",
+      "scientific_name": "Bostrychia hagedash",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufescent Tiger Heron",
+      "scientific_name": "Tigrisoma lineatum",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Great Grey Owl",
+      "scientific_name": "Strix nebulosa",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Mountain Serpent Eagle",
+      "scientific_name": "Spilornis kinabaluensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "fasciated tiger heron",
+      "scientific_name": "Tigrisoma fasciatum",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Pternistis nobilis",
+      "scientific_name": "Pternistis nobilis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Pternistis ochropectus",
+      "scientific_name": "Pternistis ochropectus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:behavior:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet"
+      ]
+    },
+    {
+      "name": "Pternistis swierstrai",
+      "scientific_name": "Pternistis swierstrai",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Eupherusa eximia",
+      "scientific_name": "Eupherusa eximia",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Undulated Tinamou",
+      "scientific_name": "Crypturellus undulatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Tepui Tinamou",
+      "scientific_name": "Crypturellus ptaritepui",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "American Coot",
+      "scientific_name": "Fulica americana",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-browed Crake",
+      "scientific_name": "Porzana cinerea",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Grey-breasted Crake",
+      "scientific_name": "Laterallus exilis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Leucippus chlorocercus",
+      "scientific_name": "Leucippus chlorocercus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Aglaeactis castelnaudii",
+      "scientific_name": "Aglaeactis castelnaudii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliothryx auritus",
+      "scientific_name": "Heliothryx auritus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia violiceps",
+      "scientific_name": "Amazilia violiceps",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Hazel Grouse",
+      "scientific_name": "Tetrastes bonasia",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Slaty Egret",
+      "scientific_name": "Egretta vinaceigula",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:conservation"
+      ],
+      "missing_fields": [
+        "diet"
+      ]
+    },
+    {
+      "name": "rock ptarmigan",
+      "scientific_name": "Lagopus muta",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Yucatan Bobwhite",
+      "scientific_name": "Colinus nigrogularis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Dimorphic Egret",
+      "scientific_name": "Egretta dimorpha",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Pacific Reef Heron",
+      "scientific_name": "Egretta sacra",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Philippine Megapode",
+      "scientific_name": "Megapodius cumingii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Anthracothorax dominicus",
+      "scientific_name": "Anthracothorax dominicus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Metallura tyrianthina",
+      "scientific_name": "Metallura tyrianthina",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Heliomaster furcifer",
+      "scientific_name": "Heliomaster furcifer",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Campylopterus hyperythrus",
+      "scientific_name": "Campylopterus hyperythrus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Crested Serpent Eagle",
+      "scientific_name": "Spilornis cheela",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Western Reef Heron",
+      "scientific_name": "Egretta gularis",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Plumed Guineafowl",
+      "scientific_name": "Guttera plumifera",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Fulvous Owl",
+      "scientific_name": "Strix fulvescens",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-breasted Waterhen",
+      "scientific_name": "Amaurornis phoenicurus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Little Tinamou",
+      "scientific_name": "Crypturellus soui",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Anthracothorax mango",
+      "scientific_name": "Anthracothorax mango",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia tobaci",
+      "scientific_name": "Amazilia tobaci",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Trocaz Pigeon",
+      "scientific_name": "Columba trocaz",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Snow Pigeon",
+      "scientific_name": "Columba leuconota",
+      "warnings": [
+        "truncated_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-and-white Crake",
+      "scientific_name": "Laterallus leucopyrrhus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Samoan Wood Rail",
+      "scientific_name": "Gallinula pacifica",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Mascarene Coot",
+      "scientific_name": "Fulica newtonii",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:behavior"
+      ],
+      "missing_fields": [
+        "diet"
+      ]
+    },
+    {
+      "name": "Miller's Rail",
+      "scientific_name": "Porzana nigra",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Caribbean Coot",
+      "scientific_name": "Fulica caribaea",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Empress Brilliant",
+      "scientific_name": "Heliodoxa imperatrix",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Dusky Grouse",
+      "scientific_name": "Dendragapus obscurus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Micronesian Megapode",
+      "scientific_name": "Megapodius laperouse",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation",
+        "duplicate_text:habitat:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Sula Megapode",
+      "scientific_name": "Megapodius bernsteinii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Barred Owl",
+      "scientific_name": "Strix varia",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Anthracothorax veraguensis",
+      "scientific_name": "Anthracothorax veraguensis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia castaneiventris",
+      "scientific_name": "Amazilia castaneiventris",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia decora",
+      "scientific_name": "Amazilia decora",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia cyanura",
+      "scientific_name": "Amazilia cyanura",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "grey-legged tinamou",
+      "scientific_name": "Crypturellus duidae",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Horned Coot",
+      "scientific_name": "Fulica cornuta",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia franciae",
+      "scientific_name": "Amazilia franciae",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-chested Cuckoo",
+      "scientific_name": "Cuculus solitarius",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Black Guineafowl",
+      "scientific_name": "Agelastes niger",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Yellow-eyed Pigeon",
+      "scientific_name": "Columba eversmanni",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Black-banded Crake",
+      "scientific_name": "Laterallus fasciatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Andean Coot",
+      "scientific_name": "Fulica ardesiaca",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-necked Wood Rail",
+      "scientific_name": "Aramides axillaris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Bartlett's Tinamou",
+      "scientific_name": "Crypturellus bartletti",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia viridicauda",
+      "scientific_name": "Amazilia viridicauda",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Berlepsch's Tinamou",
+      "scientific_name": "Crypturellus berlepschi",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia beryllina",
+      "scientific_name": "Amazilia beryllina",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Great Nicobar Serpent Eagle",
+      "scientific_name": "Spilornis klossi",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Emu",
+      "scientific_name": "Dromaius novaehollandiae",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Speckled Pigeon",
+      "scientific_name": "Columba guinea",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia versicolor",
+      "scientific_name": "Amazilia versicolor",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Philippine Serpent Eagle",
+      "scientific_name": "Spilornis holospilus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Thicket Tinamou",
+      "scientific_name": "Crypturellus cinnamomeus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Campylopterus rufus",
+      "scientific_name": "Campylopterus rufus",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-webbed Brilliant",
+      "scientific_name": "Heliodoxa branickii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Sichuan Wood Owl",
+      "scientific_name": "Strix davidi",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Ocellated Quail",
+      "scientific_name": "Cyrtonyx ocellatus",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Snipe-rail",
+      "scientific_name": "Capellirallus karamu",
+      "warnings": [
+        "keyword_extracted:distribution",
+        "keyword_extracted:conservation",
+        "duplicate_text:distribution:conservation"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Sulawesi Cuckoo",
+      "scientific_name": "Cuculus crassirostris",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rusty-barred Owl",
+      "scientific_name": "Strix hylophila",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia tzacatl",
+      "scientific_name": "Amazilia tzacatl",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Metallura phoebe",
+      "scientific_name": "Metallura phoebe",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Anthracothorax viridis",
+      "scientific_name": "Anthracothorax viridis",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Mottled Wood Owl",
+      "scientific_name": "Strix ocellata",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Ramphomicron microrhynchum",
+      "scientific_name": "Ramphomicron microrhynchum",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Aglaiocercus coelestis",
+      "scientific_name": "Aglaiocercus coelestis",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Sooty Grouse",
+      "scientific_name": "Dendragapus fuliginosus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Sulawesi Serpent Eagle",
+      "scientific_name": "Spilornis rufipectus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Brown Tinamou",
+      "scientific_name": "Crypturellus obsoletus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-banded Owl",
+      "scientific_name": "Strix albitarsis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Olive Ibis",
+      "scientific_name": "Bostrychia olivacea",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Scaled Quail",
+      "scientific_name": "Callipepla squamata",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "California Quail",
+      "scientific_name": "Callipepla californica",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "habitat",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia viridigaster",
+      "scientific_name": "Amazilia viridigaster",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Crested Bobwhite",
+      "scientific_name": "Colinus cristatus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Melanesian Megapode",
+      "scientific_name": "Megapodius eremita",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Spotted Owl",
+      "scientific_name": "Strix occidentalis",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat",
+        "keyword_extracted:diet"
+      ],
+      "missing_fields": [
+        "behavior",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia fimbriata",
+      "scientific_name": "Amazilia fimbriata",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Indian cuckoo",
+      "scientific_name": "Cuculus micropterus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Speckled Wood Pigeon",
+      "scientific_name": "Columba hodgsonii",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Gambel's Quail",
+      "scientific_name": "Callipepla gambelii",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:behavior"
+      ],
+      "missing_fields": [
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Gould's Jewelfront",
+      "scientific_name": "Heliodoxa aurescens",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Rufous-sided Crake",
+      "scientific_name": "Laterallus melanophaius",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Grey-cowled Wood Rail",
+      "scientific_name": "Aramides cajaneus",
+      "warnings": [
+        "truncated_description",
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "White-winged Coot",
+      "scientific_name": "Fulica leucoptera",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Greater Sand Plover",
+      "scientific_name": "Charadrius leschenaultii",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Russet-crowned Crake",
+      "scientific_name": "Laterallus viridis",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Red-winged Wood Rail",
+      "scientific_name": "Aramides calopterus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Red-fronted Coot",
+      "scientific_name": "Fulica rufifrons",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Brazilian Tinamou",
+      "scientific_name": "Crypturellus strigulosus",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Amazilia candida",
+      "scientific_name": "Amazilia candida",
+      "warnings": [
+        "short_description"
+      ],
+      "missing_fields": [
+        "habitat",
+        "behavior",
+        "diet",
+        "distribution",
+        "conservation"
+      ]
+    },
+    {
+      "name": "Western Bronze-naped Pigeon",
+      "scientific_name": "Columba iriditorques",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Silvery Pigeon",
+      "scientific_name": "Columba argentina",
+      "warnings": [
+        "keyword_extracted:habitat",
+        "keyword_extracted:conservation"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet"
+      ]
+    },
+    {
+      "name": "Crested Guineafowl",
+      "scientific_name": "Guttera pucherani",
+      "warnings": [
+        "keyword_extracted:habitat"
+      ],
+      "missing_fields": [
+        "behavior",
+        "diet",
+        "conservation"
+      ]
+    }
+  ]
+}

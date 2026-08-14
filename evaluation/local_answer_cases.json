@@ -1,0 +1,212 @@
+[
+  {
+    "category": "normal_chinese",
+    "name": "wild_turkey_distribution_zh",
+    "query": "Wild Turkey 能在哪些地方看到？",
+    "expected_status": "answered",
+    "required_any_groups": [["加拿大南部", "加拿大的南部"], ["美国"], ["墨西哥北部", "墨西哥的北部"], ["[E1]"]]
+  },
+  {
+    "category": "paraphrased_english",
+    "name": "wild_turkey_distribution_en",
+    "query": "In what regions might someone encounter Meleagris gallopavo?",
+    "expected_status": "answered",
+    "required_any_groups": [["southern Canada"], ["USA", "United States"], ["northern Mexico"], ["[E1]"]]
+  },
+  {
+    "category": "paraphrased_english",
+    "name": "ocellated_turkey_distribution_en",
+    "query": "In which parts of the world can the Ocellated Turkey be encountered?",
+    "expected_status": "answered",
+    "required_any_groups": [["Mexico"], ["Guatemala"], ["Belize"], ["[E1]"]]
+  },
+  {
+    "category": "chinese_alias",
+    "name": "ocellated_turkey_chinese_alias",
+    "query": "眼斑吐綬雞分布在哪里？",
+    "expected_status": "answered",
+    "required_any_groups": [["墨西哥"], ["危地马拉", "危地馬拉"], ["伯利兹", "伯利茲", "贝里斯", "貝里斯", "Belize"], ["[E1]"]]
+  },
+  {
+    "category": "misspelled_name",
+    "name": "ocellated_turkey_misspelled",
+    "query": "Where is the Ocelated Turkey distributed?",
+    "expected_status": "answered",
+    "required_any_groups": [["Mexico"], ["Guatemala"], ["Belize"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "great_nicobar_habitat_en",
+    "query": "Which kind of environment does Spilornis klossi call home?",
+    "expected_status": "answered",
+    "required_any_groups": [["forest"], ["Great Nicobar"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "great_nicobar_conservation_zh",
+    "query": "Great Nicobar Serpent Eagle 面临哪些生存压力？",
+    "expected_status": "answered",
+    "required_any_groups": [["栖息地"], ["丧失", "損失", "损失", "破坏"], ["人工核验", "人工检查"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "weka_diet_zh",
+    "query": "Weka 平时以哪些东西为食？",
+    "expected_status": "answered",
+    "required_any_groups": [["无脊椎", "無脊椎"], ["水果", "果实", "果實"], ["人工核验", "人工检查"], ["[E1]"]]
+  },
+  {
+    "category": "paraphrased_english",
+    "name": "weka_diet_en",
+    "query": "What normally appears on the Weka's menu?",
+    "expected_status": "answered",
+    "required_any_groups": [["invertebrate"], ["fruit"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "normal_english",
+    "name": "weka_distribution_en",
+    "query": "Where is Weka distributed?",
+    "expected_status": "answered",
+    "required_any_groups": [["New Zealand"], ["North"], ["South"], ["Stewart"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "spotted_owl_habitat_zh",
+    "query": "Spotted Owl 通常生活在怎样的环境中？",
+    "expected_status": "answered",
+    "required_any_groups": [["Spotted Owl"], ["北美"], ["老龄林", "老林", "原始森林", "古老森林", "成熟森林", "旧生长森林", "舊生長森林"], ["人工核验", "人工检查"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "spotted_owl_diet_en",
+    "query": "What does the Spotted Owl eat?",
+    "expected_status": "answered",
+    "required_any_groups": [["small mammals"], ["birds"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "barred_owl_habitat_zh",
+    "query": "Barred Owl 的栖息地是什么？",
+    "expected_status": "answered",
+    "required_any_groups": [["成熟森林"], ["开阔林地", "开阔的林地", "开放林地", "开放的林地", "疏林"], ["人工核验", "人工检查"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "barred_owl_diet_en",
+    "query": "Which foods does Strix varia consume?",
+    "expected_status": "answered",
+    "required_any_groups": [["small mammals"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "normal_chinese",
+    "name": "black_heron_description_zh",
+    "query": "Black Heron 是一种怎样的鸟？",
+    "expected_status": "answered",
+    "required_any_groups": [["Black Heron"], ["非洲"], ["翅膀"], ["[E1]"]]
+  },
+  {
+    "category": "normal_english",
+    "name": "black_heron_distribution_en",
+    "query": "Where is Black Heron distributed?",
+    "expected_status": "answered",
+    "required_any_groups": [["Africa"], ["Sahara"], ["Madagascar"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "great_curassow_habitat_zh",
+    "query": "Great Curassow 会选择什么样的地方生活？",
+    "expected_status": "answered",
+    "required_any_groups": [["雨林"], ["墨西哥"], ["哥伦比亚", "哥倫比亞"], ["人工核验", "人工检查"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "great_curassow_diet_en",
+    "query": "What does the Great Curassow eat?",
+    "expected_status": "answered",
+    "required_any_groups": [["fruit"], ["arthropod"], ["small vertebrate"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "normal_chinese",
+    "name": "ruffed_grouse_distribution_zh",
+    "query": "Ruffed Grouse 分布在哪些地方？",
+    "expected_status": "answered",
+    "required_any_groups": [["阿拉斯加"], ["加拿大"], ["美国北部", "美國北部", "美国的北部"], ["[E1]"]]
+  },
+  {
+    "category": "normal_english",
+    "name": "black_guan_distribution_en",
+    "query": "Where is Black Guan distributed?",
+    "expected_status": "answered",
+    "required_any_groups": [["Costa Rica"], ["Panama"], ["[E1]"]]
+  },
+  {
+    "category": "review_required",
+    "name": "helmeted_curassow_habitat_en",
+    "query": "Which kind of environment does Helmeted Curassow call home?",
+    "expected_status": "answered",
+    "required_any_groups": [["cloud forest", "cloud-forest"], ["Venezuela"], ["Colombia"], ["human verification", "human review", "verified"], ["[E1]"]]
+  },
+  {
+    "category": "normal_chinese",
+    "name": "great_spotted_kiwi_distribution_zh",
+    "query": "Great Spotted Kiwi 分布在哪里？",
+    "expected_status": "answered",
+    "required_any_groups": [["新西兰", "紐西蘭", "新西蘭"], ["南岛", "南島"], ["[E1]"]]
+  },
+  {
+    "category": "missing_evidence",
+    "name": "ocellated_turkey_missing_diet",
+    "query": "Ocellated Turkey 吃什么？",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["没有足够证据"]]
+  },
+  {
+    "category": "missing_evidence",
+    "name": "wild_turkey_missing_habitat",
+    "query": "Wild Turkey 的栖息地是什么？",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["没有足够证据"]]
+  },
+  {
+    "category": "missing_evidence",
+    "name": "black_heron_missing_diet",
+    "query": "What does the Black Heron eat?",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["not sufficient", "insufficient"]]
+  },
+  {
+    "category": "missing_evidence",
+    "name": "weka_missing_conservation",
+    "query": "Weka 的保护情况如何？",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["没有足够证据"]]
+  },
+  {
+    "category": "missing_species",
+    "name": "no_species_chinese",
+    "query": "它吃什么？",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["明确"], ["鸟类", "鸟"]]
+  },
+  {
+    "category": "missing_species",
+    "name": "no_species_english",
+    "query": "What is its habitat?",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["specify"], ["species"]]
+  },
+  {
+    "category": "multiple_species",
+    "name": "multiple_species_english",
+    "query": "Compare Ocellated Turkey and Wild Turkey distribution.",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["one"], ["species"]]
+  },
+  {
+    "category": "multiple_species",
+    "name": "multiple_species_chinese",
+    "query": "Spotted Owl 和 Barred Owl 的栖息地有什么不同？",
+    "expected_status": "insufficient_evidence",
+    "required_any_groups": [["一次只能"], ["分别提问"]]
+  }
+]

@@ -1,3 +1,6 @@
+import math
+from typing import Optional
+
 from transformers import PretrainedConfig
 
 
@@ -94,10 +97,11 @@ class RMSNorm(nn.Module):
     def forward(self, x):
         return self.weight * x * self._norm(x.float()).to(x.dtype)
 
-def precompute_freqs_cis(dim: int, end: int = (32 * 1024), rope_base, rope_scaling: Optional[dict] = None):
+def precompute_freqs_cis(dim: int, rope_base: float, end: int = (32 * 1024), rope_scaling: Optional[dict] = None):
     #initialize freqs and attn_factor
     freqs, attn_factor = (1.0/(rope_base**(torch.arange(0, dim, 2)[: (dim // 2)].float() / dim)),1.0)
 
+    orig_max, factor, beta_fast, beta_slow = end, 1.0, 32, 1
     if rope_scaling is not None:
         orig_max, factor, beta_fast, beta_slow = (
             rope_scaling["original_max_position_embeddings"], 
@@ -119,8 +123,8 @@ def precompute_freqs_cis(dim: int, end: int = (32 * 1024), rope_base, rope_scali
     
     t=torch.arange(end, device=freqs.device).float()
     freqs=torch.outer(t, freqs).float()
-    freqs_cos=(torch.cat([torch.cos(freqs), torch.cos(freqs)],dim=-1)*torch.attn_factor)
-    freqs_sin=(torch.cat([torch.sin(freqs), torch.sin(freqs)],dim=-1)*torch.attn_factor)
+    freqs_cos=(torch.cat([torch.cos(freqs), torch.cos(freqs)],dim=-1)*attn_factor)
+    freqs_sin=(torch.cat([torch.sin(freqs), torch.sin(freqs)],dim=-1)*attn_factor)
     return freqs_cos, freqs_sin
 
 #RoPE

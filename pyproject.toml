@@ -1,7 +1,7 @@
 [project]
 name = "birdlord"
 version = "0.1.0"
-description = "Add your description here"
+description = "Evidence-grounded bird knowledge retrieval for ecology workflows"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -34,4 +34,7 @@ dependencies = [
     "modelscope==1.37.0",
     "torch==2.6.0",
     "torchvision==0.21.0",
+    "joblib>=1.5.3",
+    "scipy>=1.17.1",
+    "faiss-cpu>=1.15.0",
 ]

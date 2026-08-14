@@ -1,0 +1,52 @@
+[
+  {
+    "name": "valid_citation",
+    "query": "Wild Turkey 能在哪些地方看到？",
+    "simulated_answer": "Wild Turkey 的繁殖区域包括加拿大南部、美国和墨西哥北部。[E1]",
+    "expected_status": "answered"
+  },
+  {
+    "name": "missing_citation",
+    "query": "Wild Turkey 能在哪些地方看到？",
+    "simulated_answer": "Wild Turkey 的繁殖区域包括加拿大南部、美国和墨西哥北部。",
+    "expected_status": "blocked",
+    "expected_error": "missing_evidence_citation"
+  },
+  {
+    "name": "invented_citation",
+    "query": "Wild Turkey 能在哪些地方看到？",
+    "simulated_answer": "Wild Turkey 在全球都有分布。[E99]",
+    "expected_status": "blocked",
+    "expected_error": "unknown_evidence_citation"
+  },
+  {
+    "name": "review_warning_auto_added",
+    "query": "Great Nicobar Serpent Eagle 面临哪些生存压力？",
+    "simulated_answer": "该物种受到栖息地退化和有限分布范围的影响。[E1]",
+    "expected_status": "answered"
+  },
+  {
+    "name": "review_warning_present",
+    "query": "Great Nicobar Serpent Eagle 面临哪些生存压力？",
+    "simulated_answer": "现有资料提到栖息地退化和有限分布范围，但该资料需要人工核验。[E1]",
+    "expected_status": "answered"
+  },
+  {
+    "name": "missing_field_evidence",
+    "query": "Ocellated Turkey 吃什么？",
+    "simulated_answer": "这段文字不应被调用。",
+    "expected_status": "insufficient_evidence"
+  },
+  {
+    "name": "missing_species",
+    "query": "它吃什么？",
+    "simulated_answer": "这段文字不应被调用。",
+    "expected_status": "insufficient_evidence"
+  },
+  {
+    "name": "multiple_species",
+    "query": "比较 Ocellated Turkey 和 Wild Turkey 的分布。",
+    "simulated_answer": "这段文字不应被调用。",
+    "expected_status": "insufficient_evidence"
+  }
+]

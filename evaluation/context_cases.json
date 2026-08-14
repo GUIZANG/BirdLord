@@ -1,0 +1,37 @@
+[
+  {"category":"normal","query":"Where is the Ocellated Turkey distributed?","expected_action":"select","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution"},
+  {"category":"normal","query":"Ocellated Turkey 分布在哪里？","expected_action":"select","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution"},
+  {"category":"normal","query":"What is the habitat of the Great Nicobar Serpent Eagle?","expected_action":"select","expected_scientific_name":"Spilornis klossi","expected_field":"habitat"},
+  {"category":"normal","query":"Great Nicobar Serpent Eagle 的保护情况如何？","expected_action":"select","expected_scientific_name":"Spilornis klossi","expected_field":"conservation"},
+  {"category":"normal","query":"What does the Weka eat?","expected_action":"select","expected_scientific_name":"Gallirallus australis","expected_field":"diet"},
+  {"category":"normal","query":"What does the Spotted Owl eat?","expected_action":"select","expected_scientific_name":"Strix occidentalis","expected_field":"diet"},
+  {"category":"normal","query":"Barred Owl 的栖息地是什么？","expected_action":"select","expected_scientific_name":"Strix varia","expected_field":"habitat"},
+  {"category":"normal","query":"Describe the behavior of the Great Grey Owl.","expected_action":"select","expected_scientific_name":"Strix nebulosa","expected_field":"behavior"},
+  {"category":"normal","query":"Wild Turkey 分布在哪些地区？","expected_action":"select","expected_scientific_name":"Meleagris gallopavo","expected_field":"distribution"},
+  {"category":"normal","query":"请介绍一下 Black Heron。","expected_action":"select","expected_scientific_name":"Egretta ardesiaca","expected_field":"description"},
+
+  {"category":"missing","query":"Ocellated Turkey 吃什么？","expected_action":"stop","expected_warning":"target_field_has_no_evidence"},
+  {"category":"missing","query":"Wild Turkey 的栖息地是什么？","expected_action":"stop","expected_warning":"target_field_has_no_evidence"},
+  {"category":"missing","query":"What does the Black Heron eat?","expected_action":"stop","expected_warning":"target_field_has_no_evidence"},
+  {"category":"missing","query":"Weka 的保护情况如何？","expected_action":"stop","expected_warning":"target_field_has_no_evidence"},
+  {"category":"missing","query":"Describe Great Nicobar Serpent Eagle behavior.","expected_action":"stop","expected_warning":"target_field_has_no_evidence"},
+
+  {"category":"misspelled","query":"Where is the Ocelated Turkey distributed?","expected_action":"select","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution","expected_warning":"species_name_fuzzy_matched"},
+  {"category":"misspelled","query":"Meleagris ocelata 分布在哪里？","expected_action":"select","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution","expected_warning":"species_name_fuzzy_matched"},
+  {"category":"misspelled","query":"Great Nicbar Serpent Eagle habitat","expected_action":"select","expected_scientific_name":"Spilornis klossi","expected_field":"habitat","expected_warning":"species_name_fuzzy_matched"},
+  {"category":"misspelled","query":"What does the Spoted Owl eat?","expected_action":"select","expected_scientific_name":"Strix occidentalis","expected_field":"diet","expected_warning":"species_name_fuzzy_matched"},
+
+  {"category":"chinese_alias","query":"眼斑吐綬雞分布在哪里？","expected_action":"select","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution"},
+  {"category":"chinese_alias","query":"紐西蘭秧雞吃什么？","expected_action":"select","expected_scientific_name":"Gallirallus australis","expected_field":"diet"},
+  {"category":"chinese_alias","query":"橫斑林鴞的栖息地是什么？","expected_action":"select","expected_scientific_name":"Strix varia","expected_field":"habitat"},
+
+  {"category":"no_species","query":"它吃什么？","expected_action":"stop","expected_warning":"target_species_not_identified"},
+  {"category":"no_species","query":"这种鸟分布在哪里？","expected_action":"stop","expected_warning":"target_species_not_identified"},
+  {"category":"no_species","query":"What is its habitat?","expected_action":"stop","expected_warning":"target_species_not_identified"},
+  {"category":"no_species","query":"请介绍一下这只鸟。","expected_action":"stop","expected_warning":"target_species_not_identified"},
+  {"category":"no_species","query":"What is its conservation status?","expected_action":"stop","expected_warning":"target_species_not_identified"},
+
+  {"category":"multiple_species","query":"Compare Ocellated Turkey and Wild Turkey distribution.","expected_action":"stop","expected_warning":"multiple_species_detected"},
+  {"category":"multiple_species","query":"Spotted Owl 和 Barred Owl 的栖息地有什么不同？","expected_action":"stop","expected_warning":"multiple_species_detected"},
+  {"category":"multiple_species","query":"请介绍 Weka 和 Black Heron。","expected_action":"stop","expected_warning":"multiple_species_detected"}
+]

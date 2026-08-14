@@ -1,0 +1,27 @@
+[
+  {
+    "query": "Where is the Ocellated Turkey distributed?",
+    "expected_scientific_name": "Meleagris ocellata",
+    "expected_field": "distribution"
+  },
+  {
+    "query": "Ocellated Turkey 分布在哪里？",
+    "expected_scientific_name": "Meleagris ocellata",
+    "expected_field": "distribution"
+  },
+  {
+    "query": "What is the habitat of the Great Nicobar Serpent Eagle?",
+    "expected_scientific_name": "Spilornis klossi",
+    "expected_field": "habitat"
+  },
+  {
+    "query": "Great Nicobar Serpent Eagle 的保护情况如何？",
+    "expected_scientific_name": "Spilornis klossi",
+    "expected_field": "conservation"
+  },
+  {
+    "query": "What does the Weka eat?",
+    "expected_scientific_name": "Gallirallus australis",
+    "expected_field": "diet"
+  }
+]

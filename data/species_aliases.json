@@ -1,0 +1,27 @@
+[
+  {
+    "scientific_name": "Meleagris ocellata",
+    "aliases": ["眼斑吐綬雞", "眼斑吐绶鸡"],
+    "source_url": "https://www.wikidata.org/wiki/Q94601"
+  },
+  {
+    "scientific_name": "Meleagris gallopavo",
+    "aliases": ["野生火雞", "野生火鸡"],
+    "source_url": "https://www.wikidata.org/wiki/Q26844"
+  },
+  {
+    "scientific_name": "Gallirallus australis",
+    "aliases": ["紐西蘭秧雞", "新西兰秧鸡"],
+    "source_url": "https://www.wikidata.org/wiki/Q756714"
+  },
+  {
+    "scientific_name": "Strix varia",
+    "aliases": ["橫斑林鴞", "横斑林鸮"],
+    "source_url": "https://www.wikidata.org/wiki/Q630457"
+  },
+  {
+    "scientific_name": "Strix occidentalis",
+    "aliases": ["西點林鴞", "西点林鸮"],
+    "source_url": "https://www.wikidata.org/wiki/Q748921"
+  }
+]

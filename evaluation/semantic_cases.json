@@ -1,0 +1,17 @@
+[
+  {"query":"In which parts of the world can the Ocellated Turkey be encountered?","expected_scientific_name":"Meleagris ocellata","expected_field":"distribution"},
+  {"query":"Which kind of environment does Spilornis klossi call home?","expected_scientific_name":"Spilornis klossi","expected_field":"habitat"},
+  {"query":"What dangers are putting the Great Nicobar Serpent Eagle at risk?","expected_scientific_name":"Spilornis klossi","expected_field":"conservation"},
+  {"query":"What normally appears on the Weka's menu?","expected_scientific_name":"Gallirallus australis","expected_field":"diet"},
+  {"query":"Which foods does Strix varia consume?","expected_scientific_name":"Strix varia","expected_field":"diet"},
+  {"query":"In what regions might someone encounter Meleagris gallopavo?","expected_scientific_name":"Meleagris gallopavo","expected_field":"distribution"},
+  {"query":"What are the typical activities and habits of the Great Grey Owl?","expected_scientific_name":"Strix nebulosa","expected_field":"behavior"},
+  {"query":"Weka 平时以哪些东西为食？","expected_scientific_name":"Gallirallus australis","expected_field":"diet"},
+  {"query":"Great Nicobar Serpent Eagle 面临哪些生存压力？","expected_scientific_name":"Spilornis klossi","expected_field":"conservation"},
+  {"query":"Spotted Owl 通常生活在怎样的环境中？","expected_scientific_name":"Strix occidentalis","expected_field":"habitat"},
+  {"query":"Wild Turkey 能在哪些地方看到？","expected_scientific_name":"Meleagris gallopavo","expected_field":"distribution"},
+  {"query":"Great Grey Owl 平时有哪些活动特点？","expected_scientific_name":"Strix nebulosa","expected_field":"behavior"},
+  {"query":"Black Heron 是一种怎样的鸟？","expected_scientific_name":"Egretta ardesiaca","expected_field":"description"},
+  {"query":"Barred Owl 一般吃哪些东西？","expected_scientific_name":"Strix varia","expected_field":"diet"},
+  {"query":"Great Curassow 会选择什么样的地方生活？","expected_scientific_name":"Crax rubra","expected_field":"habitat"}
+]

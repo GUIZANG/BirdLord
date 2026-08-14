@@ -18,8 +18,10 @@ from __future__ import annotations
 import json
 import logging
 from pathlib import Path
+from urllib.parse import quote
 
-from clean_data import clean_text, extract_fields
+from clean_data import clean_text, extract_fields_with_methods
+from data_quality import assess_record_quality
 
 BASE_DIR = Path(__file__).resolve().parent.parent          # -> data/
 RAW_DIR = BASE_DIR / "raw"
@@ -42,12 +44,17 @@ def safe_filename(name: str) -> str:
     return slug.strip("_") or "unnamed"
 
 
-def load_json(path: Path):
+def load_json(path: Path, *, warn_missing: bool = True):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
-        log.warning("could not read %s: %s", path, exc)
+        if warn_missing or path.exists():
+            log.warning("could not read %s: %s", path, exc)
         return None
+
+
+def source_ref(provider: str, url: str, method: str) -> dict[str, str]:
+    return {"provider": provider, "url": url, "method": method}
 
 
 def build_records() -> list[dict]:
@@ -62,23 +69,43 @@ def build_records() -> list[dict]:
             continue
 
         sources: list[str] = ["Wikidata"]
+        wikidata_url = f"https://www.wikidata.org/wiki/{sp.get('id', '')}" if sp.get("id") else ""
+        wiki_title = (sp.get("wiki_title") or name).replace(" ", "_")
+        wikipedia_url = f"https://en.wikipedia.org/wiki/{quote(wiki_title)}"
+        provenance: dict[str, list[dict[str, str]]] = {
+            "name": [source_ref("Wikidata", wikidata_url, "direct_source")],
+            "scientific_name": [source_ref("Wikidata", wikidata_url, "direct_source")],
+            "image": [source_ref("Wikidata", wikidata_url, "direct_source")],
+        }
+        field_status = {field: "missing" for field in (
+            "description", "habitat", "behavior", "diet", "distribution", "conservation", "taxonomy"
+        )}
 
         # --- description: prefer the full Wikipedia paragraph, else Wikidata one-liner ---
         description = clean_text(sp.get("description", ""))
+        if description:
+            provenance["description"] = [source_ref("Wikidata", wikidata_url, "source_summary")]
+            field_status["description"] = "source_summary"
         habitat = behavior = diet = distribution = conservation = ""
 
-        wiki = load_json(WIKIPEDIA_DIR / f"{safe_filename(sci)}.json")
+        wiki = load_json(WIKIPEDIA_DIR / f"{safe_filename(sci)}.json", warn_missing=False)
         if wiki and wiki.get("text"):
             full = clean_text(wiki["text"])
             if full:
                 description = full
                 # heuristic split of the paragraph into schema fields (empty if absent)
-                fields = extract_fields(full)
-                habitat = fields["habitat"]
-                behavior = fields["behavior"]
-                diet = fields["diet"]
-                distribution = fields["distribution"]
-                conservation = fields["conservation"]
+                provenance["description"] = [source_ref("Wikipedia", wikipedia_url, "direct_source")]
+                field_status["description"] = "direct_source"
+                fields = extract_fields_with_methods(full)
+                habitat = fields["habitat"]["text"]
+                behavior = fields["behavior"]["text"]
+                diet = fields["diet"]["text"]
+                distribution = fields["distribution"]["text"]
+                conservation = fields["conservation"]["text"]
+                for field in ("habitat", "behavior", "diet", "distribution", "conservation"):
+                    if fields[field]["text"]:
+                        provenance[field] = [source_ref("Wikipedia", wikipedia_url, fields[field]["method"])]
+                        field_status[field] = fields[field]["method"]
                 sources.append("Wikipedia")
 
         # --- GBIF taxonomy + English descriptive sections (fills gaps only) ---
@@ -88,15 +115,34 @@ def build_records() -> list[dict]:
             family = gbif.get("family", "") or ""
             order = gbif.get("order", "") or ""
             sections = gbif.get("sections", {}) or {}
-            habitat = habitat or clean_text(sections.get("habitat", ""))
-            behavior = behavior or clean_text(sections.get("behavior", ""))
-            diet = diet or clean_text(sections.get("diet", ""))
-            distribution = distribution or clean_text(sections.get("distribution", ""))
-            conservation = conservation or clean_text(sections.get("conservation", ""))
+            gbif_url = f"https://www.gbif.org/species/{gbif.get('usageKey')}" if gbif.get("usageKey") else ""
+            if family or order:
+                provenance["taxonomy"] = [source_ref("GBIF", gbif_url, "direct_source")]
+                field_status["taxonomy"] = "direct_source"
+            current_values = {
+                "habitat": habitat,
+                "behavior": behavior,
+                "diet": diet,
+                "distribution": distribution,
+                "conservation": conservation,
+            }
+            for field, current in current_values.items():
+                direct_text = clean_text(sections.get(field, ""))
+                # A source's dedicated field is stronger evidence than a field
+                # guessed from keywords in a general paragraph.
+                if direct_text and field_status[field] != "direct_source":
+                    current_values[field] = direct_text
+                    provenance[field] = [source_ref("GBIF", gbif_url, "direct_source")]
+                    field_status[field] = "direct_source"
+            habitat = current_values["habitat"]
+            behavior = current_values["behavior"]
+            diet = current_values["diet"]
+            distribution = current_values["distribution"]
+            conservation = current_values["conservation"]
             if family or order:
                 sources.append("GBIF")
 
-        records.append({
+        record = {
             "name": name,
             "scientific_name": sci,
             "taxonomy": {"family": family, "order": order},
@@ -108,7 +154,10 @@ def build_records() -> list[dict]:
             "conservation": conservation,
             "image": sp.get("image", ""),
             "source": sources,
-        })
+            "provenance": provenance,
+        }
+        record["quality"] = assess_record_quality(record, field_status)
+        records.append(record)
     return records
 
 

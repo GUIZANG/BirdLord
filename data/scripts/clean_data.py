@@ -72,31 +72,69 @@ _FIELD_KEYWORDS: dict[str, tuple[str, ...]] = {
                 "nests in", "breeds in"),
     "behavior": ("behaviour", "behavior", "social", "call", "song", "vocal",
                  "migrat", "flock", "territorial", "courtship", "display"),
-    "diet": ("diet", "feeds on", "feeds", "prey", "eats", "forages",
-             "foraging", "carnivor", "herbivor", "omnivor", "insectivor",
-             "fish", "seeds", "fruit", "nectar"),
+    # Diet and conservation are handled by stricter functions below. Broad
+    # words such as "prey" or "threatened" produced obvious false matches.
+    "diet": (),
     "distribution": ("native to", "distribution", "range", "endemic",
                      "occurs in", "distributed", "found across",
                      "throughout", "widespread"),
-    "conservation": ("conservation", "endangered", "threatened", "extinct",
-                     "vulnerable", "least concern", "iucn", "population decline",
-                     "protected"),
+    "conservation": (),
 }
+
+_CONSERVATION_TERMS = (
+    "conservation status", "listed as", "endangered", "critically endangered",
+    "vulnerable", "least concern", "near threatened", "extinct", "iucn",
+    "population decline", "protected species", "threatened by",
+)
+
+
+def _matches_diet(sentence: str) -> bool:
+    low = sentence.lower()
+    if re.search(r"\bdiet\b|\b(?:eats?|eating|consumes?)\b|\bpreys?\s+on\b", low):
+        return True
+    # "feeds on seeds" is diet; "feeds mainly on the ground" only describes
+    # where feeding happens and must not be labelled as food.
+    match = re.search(r"\bfeeds?\s+(?:mainly\s+|primarily\s+)?on\s+(.+)", low)
+    if match:
+        following = match.group(1).lstrip()
+        non_food_locations = ("the ground", "ground", "the forest floor", "forest floor", "trees")
+        return not following.startswith(non_food_locations)
+    food_words = r"fruit|arthropod|insect|nectar|seed|mammal|vertebrate|invertebrate|fish|reptile"
+    if re.search(rf"\bforag(?:e|es|ing)\b.{{0,60}}\bfor\b.{{0,80}}\b(?:{food_words})", low):
+        return True
+    if re.search(r"\btakes energy from\b.{0,80}\bnectar\b", low):
+        return True
+    return bool(re.search(r"\bomnivores?\b.{0,80}\bfeed", low))
+
+
+def _matches_conservation(sentence: str) -> bool:
+    return any(term in sentence.lower() for term in _CONSERVATION_TERMS)
+
+
+def extract_fields_with_methods(abstract: str) -> dict[str, dict[str, str]]:
+    """Extract fields and record that a keyword rule, not a source section, did it."""
+    result = {k: {"text": "", "method": "missing"} for k in _FIELD_KEYWORDS}
+    for sentence in split_sentences(abstract):
+        low = sentence.lower()
+        for field, keywords in _FIELD_KEYWORDS.items():
+            if result[field]["text"]:
+                continue
+            if field == "diet":
+                matched = _matches_diet(sentence)
+            elif field == "conservation":
+                matched = _matches_conservation(sentence)
+            else:
+                matched = any(keyword in low for keyword in keywords)
+            if matched:
+                result[field] = {"text": sentence, "method": "keyword_extraction"}
+    return result
 
 
 def extract_fields(abstract: str) -> dict[str, str]:
     """Heuristically pull habitat/behavior/diet/distribution/conservation
     sentences out of a cleaned abstract. Returns empty strings when not found."""
-    result = {k: "" for k in _FIELD_KEYWORDS}
-    sentences = split_sentences(abstract)
-    for sentence in sentences:
-        low = sentence.lower()
-        for field, keywords in _FIELD_KEYWORDS.items():
-            if result[field]:
-                continue
-            if any(kw in low for kw in keywords):
-                result[field] = sentence
-    return result
+    detailed = extract_fields_with_methods(abstract)
+    return {field: item["text"] for field, item in detailed.items()}
 
 
 if __name__ == "__main__":
