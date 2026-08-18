@@ -1033,3 +1033,81 @@ JSON 是一种固定的数据写法，可以理解成带名称的表格。网页
 ### 5. 面试说法
 
 > 我把命令行中的 Context、模型回答和引用检查抽成统一服务，再用 Flask 提供问答接口。接口不只是返回一段文字，还返回处理状态、证据来源和人工核验标记。服务启动时只加载一次检索目录，没有证据时不会调用模型；本地模型故障时会返回可识别的错误。这样网页和其他系统都能复用同一套问答逻辑，也便于记录和排查问题。
+
+## 十七、AutoDL 使用 vLLM
+
+### 1. 是否可以替换 Ollama
+
+可以。当前 Mac 本地开发使用 Ollama；AutoDL 的 NVIDIA GPU 服务器建议使用 vLLM。Ollama 和 vLLM 都负责运行大模型，BirdLord 前面的数据处理、检索、Context 和提示词不需要改变，只替换最后的模型调用方式。
+
+vLLM 会提供一个与 OpenAI 常见接口格式相同的本地地址，例如 `http://127.0.0.1:8000/v1/chat/completions`。这里的“兼容”只表示请求格式相似，不表示把资料发送给 OpenAI。
+
+### 2. 推荐结构
+
+```text
+网页或调用方
+      ↓
+BirdLord 后端接口（对外）
+      ↓
+Context 筛选证据和构建提示词
+      ↓
+vLLM（只监听服务器内部 127.0.0.1:8000）
+      ↓
+Qwen3-8B-AWQ
+```
+
+不要直接把 vLLM 端口公开给用户，否则用户可以绕过 BirdLord 的证据筛选和引用检查。
+
+### 3. 模型与显卡建议
+
+- 24GB 显存：推荐 `Qwen/Qwen3-8B-AWQ`，空间更宽松，也能给 Context 检索和多人请求留余量；
+- 16GB 显存：也优先使用 AWQ 四位压缩版，并降低同时处理的问题数量；
+- 不建议直接复制 Ollama 下载的模型文件。vLLM 使用 Hugging Face 或 ModelScope 格式的模型，重新下载官方 `Qwen/Qwen3-8B-AWQ` 更稳妥。
+
+AWQ 是一种四位压缩方式，可以简单理解成“用少量回答能力换取明显更低的显存占用”。
+
+### 4. AutoDL 启动示例
+
+建议单独创建 vLLM 环境，因为 vLLM 对 PyTorch 和 CUDA 版本要求严格，不要直接改坏 BirdLord 当前环境。
+
+```bash
+python -m venv /root/autodl-tmp/venvs/birdlord-vllm
+source /root/autodl-tmp/venvs/birdlord-vllm/bin/activate
+python -m pip install --upgrade pip
+python -m pip install vllm
+```
+
+启动模型服务：
+
+```bash
+vllm serve Qwen/Qwen3-8B-AWQ \
+  --served-model-name qwen3:8b \
+  --host 127.0.0.1 \
+  --port 8000 \
+  --max-model-len 8192 \
+  --gpu-memory-utilization 0.85 \
+  --generation-config vllm \
+  --api-key 请替换成随机密钥
+```
+
+`--max-model-len 8192` 表示一次问题、证据和回答合计最多使用的文字单位数量。BirdLord 的资料包很短，不需要为了追求很大的数字浪费显存。
+
+`--gpu-memory-utilization 0.85` 表示最多让 vLLM 使用大约 85% 的显存，为其他程序保留空间。实际值要根据显卡和运行情况调整。
+
+### 5. BirdLord 需要增加的内容
+
+- 增加 `vllm` 模型提供方式；
+- 默认连接 `http://127.0.0.1:8000/v1`；
+- 从环境变量读取访问密钥，不能把密钥写进代码；
+- 每次请求明确关闭 Qwen3 思考模式；
+- 保留温度为 0、最多生成 400 个文字单位的现有设置；
+- 为 vLLM 客户端增加假的接口测试；
+- 使用原有 30 题重新测试，不能因为模型名称相同就假设答案完全一致。
+
+### 6. AutoDL 端口
+
+AutoDL 实例没有普通的独立公网地址。官方提供 6006 和 6008 的服务映射；个人用户也可以通过 SSH 隧道访问服务器端口。第一版建议 BirdLord 后端监听 6006，vLLM 仍只监听 127.0.0.1:8000。
+
+### 7. 面试说法
+
+> 本地开发阶段我使用 Ollama，因为安装简单；部署到 AutoDL 的 NVIDIA GPU 服务器后改用 vLLM，因为它更适合作为模型服务并处理多个请求。迁移没有改动 RAG 主流程，只替换模型调用层。vLLM 只在服务器内部开放，外部请求必须先经过 BirdLord 的 Context 筛选、引用检查和日志记录。迁移后我仍会使用同一套 30 题回归测试，确认运行工具变化没有影响答案质量。
