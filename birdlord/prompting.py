@@ -3,20 +3,20 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from dataclasses import asdict, dataclass
 from datetime import datetime, timezone
 from html import escape
 from pathlib import Path
 from typing import Protocol
-from urllib.request import ProxyHandler, Request, build_opener
 
 from .context import ContextBundle
 
 
 DEFAULT_ANSWER_MODEL = "gpt-4.1-mini-2025-04-14"
-DEFAULT_LOCAL_ANSWER_MODEL = "qwen3:8b"
-DEFAULT_OLLAMA_CHAT_URL = "http://127.0.0.1:11434/api/chat"
+DEFAULT_VLLM_ANSWER_MODEL = "Qwen/Qwen3-8B-AWQ"
+DEFAULT_VLLM_BASE_URL = "http://127.0.0.1:8000/v1"
 DEFAULT_ANSWER_LOG_PATH = Path(__file__).resolve().parent.parent / "artifacts" / "answer_runs.jsonl"
 
 SYSTEM_INSTRUCTIONS = """You are BirdLord, an evidence-grounded bird information assistant for ecology work.
@@ -96,40 +96,31 @@ class OpenAIChatAnswerClient:
         return (response.choices[0].message.content or "").strip()
 
 
-class OllamaAnswerClient:
-    """Call the local Ollama service without sending evidence to the internet."""
+class VLLMAnswerClient:
+    """Call a vLLM OpenAI-compatible server."""
 
-    def __init__(self, endpoint: str = DEFAULT_OLLAMA_CHAT_URL, opener=None):
-        self.endpoint = endpoint
-        # Never send localhost evidence through HTTP_PROXY/HTTPS_PROXY.
-        self.opener = opener or build_opener(ProxyHandler({})).open
+    def __init__(self, client=None, *, base_url: str | None = None, api_key: str | None = None):
+        if client is None:
+            from openai import OpenAI
+
+            client = OpenAI(
+                base_url=base_url or os.environ.get("VLLM_BASE_URL", DEFAULT_VLLM_BASE_URL),
+                api_key=api_key or os.environ.get("VLLM_API_KEY", "EMPTY"),
+            )
+        self.client = client
 
     def generate(self, *, instructions: str, input_text: str, model: str) -> str:
-        payload = {
-            "model": model,
-            "messages": [
+        response = self.client.chat.completions.create(
+            model=model,
+            temperature=0,
+            max_tokens=400,
+            messages=[
                 {"role": "system", "content": instructions},
                 {"role": "user", "content": input_text},
             ],
-            "stream": False,
-            "think": False,
-            "keep_alive": "5m",
-            "options": {
-                "num_ctx": 8192,
-                "num_predict": 400,
-                "temperature": 0,
-                "seed": 42,
-            },
-        }
-        request = Request(
-            self.endpoint,
-            data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
+            extra_body={"chat_template_kwargs": {"enable_thinking": False}},
         )
-        with self.opener(request, timeout=180) as response:
-            result = json.loads(response.read().decode("utf-8"))
-        return str(result.get("message", {}).get("content", "")).strip()
+        return (response.choices[0].message.content or "").strip()
 
 
 def prepare_context_for_model(context_text: str) -> str:

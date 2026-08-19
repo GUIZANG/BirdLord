@@ -18,10 +18,10 @@ from birdlord.semantic import (
 )
 from birdlord.prompting import (
     DEFAULT_ANSWER_MODEL,
-    DEFAULT_LOCAL_ANSWER_MODEL,
+    DEFAULT_VLLM_ANSWER_MODEL,
     GroundedAnswerService,
-    OllamaAnswerClient,
     OpenAIChatAnswerClient,
+    VLLMAnswerClient,
     append_answer_log,
     build_prompt,
 )
@@ -81,12 +81,12 @@ def build_parser() -> argparse.ArgumentParser:
     )
     answer_parser.add_argument("--semantic-index", type=Path, default=DEFAULT_SEMANTIC_INDEX_PATH)
     answer_parser.add_argument(
-        "--provider", choices=("ollama", "openai"), default="ollama",
-        help="ollama=local model; openai=remote API",
+        "--provider", choices=("vllm", "openai"), default="vllm",
+        help="vllm=self-hosted model server; openai=remote API",
     )
     answer_parser.add_argument(
         "--model", default=None,
-        help="defaults to qwen3:8b for Ollama or a pinned OpenAI model",
+        help="defaults to Qwen3-8B-AWQ for vLLM or a pinned OpenAI model",
     )
     answer_parser.add_argument("--dry-run", action="store_true", help="show the prompt without calling a model")
     answer_parser.add_argument("--json", action="store_true", help="machine-readable output")
@@ -169,15 +169,15 @@ def main() -> int:
             return 0
 
         model = args.model or (
-            DEFAULT_LOCAL_ANSWER_MODEL if args.provider == "ollama" else DEFAULT_ANSWER_MODEL
+            DEFAULT_VLLM_ANSWER_MODEL if args.provider == "vllm" else DEFAULT_ANSWER_MODEL
         )
         if bundle.selected and args.provider == "openai" and not os.environ.get("OPENAI_API_KEY"):
             print("OPENAI_API_KEY is not set. Use --dry-run to inspect the prompt without an API call.")
             return 2
         if not bundle.selected:
             client = None
-        elif args.provider == "ollama":
-            client = OllamaAnswerClient()
+        elif args.provider == "vllm":
+            client = VLLMAnswerClient()
         else:
             client = OpenAIChatAnswerClient()
         try:

@@ -1,4 +1,4 @@
-"""Run fixed answer-quality checks against the locally deployed Ollama model."""
+"""Run fixed answer-quality checks against the self-hosted vLLM model."""
 
 from __future__ import annotations
 
@@ -16,9 +16,9 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from birdlord.context import ContextBuilder
 from birdlord.prompting import (
-    DEFAULT_LOCAL_ANSWER_MODEL,
+    DEFAULT_VLLM_ANSWER_MODEL,
     GroundedAnswerService,
-    OllamaAnswerClient,
+    VLLMAnswerClient,
     add_required_review_warning,
     build_prompt,
     validate_answer,
@@ -31,7 +31,7 @@ CASES_PATH = Path(__file__).with_name("local_answer_cases.json")
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Evaluate the local BirdLord answer model")
-    parser.add_argument("--model", default=DEFAULT_LOCAL_ANSWER_MODEL)
+    parser.add_argument("--model", default=DEFAULT_VLLM_ANSWER_MODEL)
     parser.add_argument("--case", action="append", help="run only this named case; repeatable")
     return parser
 
@@ -42,7 +42,7 @@ def main() -> int:
         print("Semantic index is missing. Run: uv run python main.py semantic-index")
         return 2
     builder = ContextBuilder(SemanticRetriever.load(DEFAULT_SEMANTIC_INDEX_PATH))
-    client = OllamaAnswerClient()
+    client = VLLMAnswerClient()
     service = GroundedAnswerService(client, model=args.model)
     cases = json.loads(CASES_PATH.read_text(encoding="utf-8"))
     if args.case:

@@ -1,14 +1,14 @@
 from __future__ import annotations
 
 import unittest
-import io
-import json
+from types import SimpleNamespace
+from unittest.mock import patch
 from dataclasses import replace
 
 from birdlord.context import ContextBuilder
 from birdlord.prompting import (
-    OllamaAnswerClient,
     GroundedAnswerService,
+    VLLMAnswerClient,
     add_required_review_warning,
     build_prompt,
     prepare_context_for_model,
@@ -124,28 +124,36 @@ class PromptingTests(unittest.TestCase):
         self.assertIn("需要人工核验", final)
         self.assertTrue(validate_answer(final, bundle).valid)
 
-    def test_local_client_disables_thinking_and_limits_context(self):
+    def test_vllm_client_disables_thinking_and_limits_answer(self):
         captured = {}
 
-        class FakeResponse(io.BytesIO):
-            def __enter__(self):
-                return self
+        class FakeCompletions:
+            def create(self, **kwargs):
+                captured.update(kwargs)
+                return SimpleNamespace(
+                    choices=[SimpleNamespace(message=SimpleNamespace(content="answer [E1]"))]
+                )
 
-            def __exit__(self, *args):
-                self.close()
-
-        def fake_open(request, timeout):
-            captured["payload"] = json.loads(request.data.decode("utf-8"))
-            captured["timeout"] = timeout
-            return FakeResponse(json.dumps({"message": {"content": "answer [E1]"}}).encode())
-
-        answer = OllamaAnswerClient(opener=fake_open).generate(
-            instructions="rules", input_text="evidence", model="qwen3:8b"
+        fake_client = SimpleNamespace(chat=SimpleNamespace(completions=FakeCompletions()))
+        answer = VLLMAnswerClient(client=fake_client).generate(
+            instructions="rules", input_text="evidence", model="Qwen/Qwen3-8B-AWQ"
         )
         self.assertEqual(answer, "answer [E1]")
-        self.assertFalse(captured["payload"]["think"])
-        self.assertEqual(captured["payload"]["options"]["num_ctx"], 8192)
-        self.assertEqual(captured["payload"]["model"], "qwen3:8b")
+        self.assertEqual(captured["max_tokens"], 400)
+        self.assertEqual(captured["temperature"], 0)
+        self.assertFalse(captured["extra_body"]["chat_template_kwargs"]["enable_thinking"])
+        self.assertEqual(captured["model"], "Qwen/Qwen3-8B-AWQ")
+
+    def test_vllm_client_uses_configured_server(self):
+        with patch("openai.OpenAI") as openai_client:
+            VLLMAnswerClient(
+                base_url="http://127.0.0.1:8000/v1",
+                api_key="test-key",
+            )
+        openai_client.assert_called_once_with(
+            base_url="http://127.0.0.1:8000/v1",
+            api_key="test-key",
+        )
 
 
 if __name__ == "__main__":
